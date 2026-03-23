@@ -1,0 +1,188 @@
+{
+  "_meta": {
+    "product": "Diabevita",
+    "product_slug": "diabevita",
+    "agents": ["EntityAgent", "ProgrammaticGenerator"],
+    "purpose": "Semantic entity buckets for entity gap analysis and content generation"
+  },
+  "ingredient_focus": {
+    "primary_actives": {
+      "gymnema_sylvestre": {
+        "entity_name": "Gymnema Sylvestre",
+        "local_name": "Gudmar",
+        "active_compound": "Gymnemic acids (standardised ≥25%)",
+        "mechanism": "Stimulates insulin secretion from pancreatic beta-cells; blocks sugar absorption in intestine",
+        "keywords": ["gymnema supplement","gymnema sylvestre benefits","gudmar powder","gymnema for blood sugar","gymnema standardized extract","gymnemic acid"],
+        "vol_india": 8200,
+        "content_type": "educational_ingredient_page",
+        "tier": 1,
+        "pubmed_angle": "RCT evidence for HbA1c reduction"
+      },
+      "karela_bitter_gourd": {
+        "entity_name": "Karela",
+        "local_name": "Bitter Gourd",
+        "active_compound": "Charantin, polypeptide-p (insulin-like compound)",
+        "mechanism": "Mimics insulin action; supports glucose uptake in cells",
+        "keywords": ["karela supplement","bitter gourd diabetes","karela jamun combo","karela juice for blood sugar","bitter gourd blood sugar"],
+        "vol_india": 4600,
+        "content_type": "educational_ingredient_page",
+        "tier": 2
+      },
+      "jamun_indian_blackberry": {
+        "entity_name": "Jamun",
+        "local_name": "Indian Blackberry",
+        "active_compound": "Jamboline, anthocyanins",
+        "mechanism": "Supports pancreatic health; enhances glucose metabolism; antioxidant protection",
+        "keywords": ["jamun supplement","jamun for diabetes","jamun seed powder","jamun juice benefits","jamun blood sugar"],
+        "vol_india": 4800,
+        "content_type": "educational_ingredient_page",
+        "tier": 2
+      },
+      "guduchi": {
+        "entity_name": "Guduchi",
+        "local_name": "Giloy / Tinospora cordifolia",
+        "mechanism": "Immune modulation; antioxidant; may support insulin receptor activity",
+        "keywords": ["guduchi supplement","giloy diabetes","guduchi powder","tinospora cordifolia","giloy for blood sugar"],
+        "vol_india": 2800,
+        "content_type": "educational_blog",
+        "tier": 3
+      }
+    },
+    "supporting_ingredients": {
+      "chromium_picolinate": {
+        "entity_name": "Chromium Picolinate",
+        "active_compound": "Trivalent chromium",
+        "mechanism": "Enhances insulin receptor sensitivity; improves cellular glucose uptake; picolinate form has 2x absorption vs other chromium forms",
+        "clinical_evidence": "RCTs show 0.8-2% HbA1c reduction with consistent supplementation",
+        "keywords": ["chromium picolinate supplement","chromium diabetes","chromium for blood sugar","chromium picolinate diabetes","trace mineral glucose control"],
+        "vol_india": 3900,
+        "cpc_inr": 31,
+        "content_type": "ingredient_educational",
+        "tier": 2
+      },
+      "vitamin_d2": {
+        "entity_name": "Vitamin D2",
+        "chemical_name": "Ergocalciferol",
+        "mechanism": "Activates insulin receptor genes; improves glucose uptake; supports insulin signaling pathways",
+        "optimal_dose": "1000-2000 IU daily",
+        "keywords": ["vitamin D2 supplement","vitamin D diabetes","vitamin D2 benefits","vitamin D blood sugar","vitamin D insulin sensitivity"],
+        "vol_india": 2000,
+        "content_type": "ingredient_page",
+        "tier": 3
+      },
+      "inulin_prebiotic": {
+        "entity_name": "Inulin",
+        "source": "Chicory root",
+        "mechanism": "Prebiotic fiber; feeds healthy gut bacteria; fermentation produces butyrate → improves insulin sensitivity at cellular level; gut-brain axis support",
+        "usp": "Base of Diabevita formula — differentiates from single-herb competitors; adds digestive health co-benefit",
+        "keywords": ["inulin powder","prebiotic diabetes","inulin blood sugar","inulin health benefits","inulin glucose control","chicory prebiotic"],
+        "vol_india": 1950,
+        "content_type": "ingredient_educational",
+        "tier": 3
+      }
+    }
+  },
+  "benefit_messaging": {
+    "primary_benefits": {
+      "blood_sugar_support": {
+        "safe_phrase": "supports healthy blood sugar",
+        "avoid_phrases": ["normalises","regulates","controls","lowers","fixes"],
+        "keywords": ["supports healthy blood sugar","blood sugar balance","glucose metabolism support","blood sugar regulation"],
+        "vol_aggregate": 28400,
+        "page_placement": "H1 / hero section"
+      },
+      "absorption_improvement": {
+        "safe_phrase": "enhanced bioavailability with standardised extracts",
+        "usp_angle": "Standardised botanical extracts vs raw herbs — consistent potency per serving",
+        "keywords": ["better absorption","improved absorption","herbal extract absorption","enhanced bioavailability","standardised extract"],
+        "vol_aggregate": 3200
+      },
+      "insulin_sensitivity": {
+        "safe_phrase": "supports insulin sensitivity",
+        "keywords": ["insulin sensitivity supplement","improve insulin sensitivity","natural insulin support","insulin receptor support"],
+        "vol_aggregate": 3000
+      }
+    },
+    "secondary_benefits": {
+      "energy_metabolism": {"keywords":["energy boost","metabolism support","metabolic health"],"vol_aggregate":1850},
+      "digestive_support": {"keywords":["digestive health","digestion support","gut health diabetes"],"vol_aggregate":1720},
+      "immunity_enhancement": {"keywords":["immunity booster","immune system support","antioxidant support"],"vol_aggregate":1680},
+      "weight_management": {"keywords":["weight management blood sugar control","metabolism booster","sugar cravings reduction"],"vol_aggregate":1200}
+    }
+  },
+  "use_case_timing": {
+    "morning_fasting": {
+      "persona_query": "Why is my blood sugar high in the morning (dawn phenomenon)?",
+      "mechanism": "Cortisol + growth hormone spikes at 4-6 AM cause overnight insulin resistance",
+      "dosage_instruction": "1 scoop 30 minutes before breakfast on empty stomach",
+      "keywords": ["morning blood sugar control","fasting glucose","overnight blood sugar","early morning high sugar","dawn phenomenon"],
+      "vol_india": 3300,
+      "content_type": "FAQ + dosage page",
+      "ad_copy_angle": "Support fasting glucose — take 30 mins before breakfast"
+    },
+    "pre_meal": {
+      "dosage_instruction": "1 scoop 30 minutes before meals with plain water",
+      "keywords": ["pre-meal sugar control","before eating blood sugar","meal time supplement","post-meal blood sugar prevention"],
+      "vol_india": 3200,
+      "content_type": "usage_instructions"
+    },
+    "evening_control": {
+      "dosage_instruction": "1 scoop 30 minutes before dinner",
+      "keywords": ["evening blood sugar control","post-dinner blood sugar","before bed supplement"],
+      "vol_india": 2100,
+      "content_type": "evening_routine_page"
+    }
+  },
+  "audience_segments": {
+    "adults_30_plus": {
+      "keywords": ["diabetes supplement for adults","middle-aged diabetes care","senior diabetes management"],
+      "vol_india": 1800,
+      "profile": "Professional, health-conscious, ₹50,000+ monthly income, busy lifestyle"
+    },
+    "pre_diabetics": {
+      "keywords": ["prediabetes supplement","prevent diabetes naturally","early stage blood sugar control","fasting glucose 100-125"],
+      "vol_india": 1450,
+      "profile": "Prevention-focused, early intervention, fasting glucose 100-125 mg/dL"
+    },
+    "type2_diabetes": {
+      "keywords": ["type 2 diabetes supplement","type 2 diabetes management","NIDDM herbal support"],
+      "vol_india": 2200,
+      "profile": "Diagnosed, medication-aware, seeking complementary support"
+    },
+    "medication_users": {
+      "keywords": ["diabetes supplement safe with medication","herbal supplement metformin","herbal complement prescription"],
+      "vol_india": 850,
+      "compliance_note": "Always emphasise 'consult doctor' + 'complementary not replacement'"
+    }
+  },
+  "trust_and_clean_label": {
+    "certifications": {
+      "keywords": ["FDA registered supplement","GMP certified diabetes powder","FSSAI approved","lab tested diabetes supplement"],
+      "vol_india": 890,
+      "content_placement": "Product page trust section / above CTA"
+    },
+    "formulation_quality": {
+      "keywords": ["clinically formulated diabetes supplement","research-backed blood sugar","scientifically tested","standardised botanical extract"],
+      "vol_india": 950,
+      "content_placement": "Product authority section"
+    },
+    "clean_label": {
+      "keywords": ["non-GMO diabetes powder","gluten-free blood sugar supplement","no added sugar","soy-free diabetes supplement","no preservatives"],
+      "vol_india": 3200,
+      "content_placement": "Product features section / badges"
+    }
+  },
+  "comparative_keywords": {
+    "safe_comparisons": {
+      "keywords": ["gymnema vs karela","jamun vs chromium","herbal vs synthetic supplement","powder vs capsule diabetes"],
+      "vol_india": 350,
+      "content_type": "Educational comparison post — no brand names"
+    },
+    "danger_zone": {
+      "keywords": ["vs metformin supplement","alternative to diabetes medicine","natural replacement for insulin"],
+      "vol_india": 620,
+      "compliance_warning": "FLAG MEDICAL CLAIM RISK",
+      "safe_rephrasing": "Complements prescribed medicines + lifestyle changes — NEVER 'alternative to' or 'replacement for'"
+    }
+  }
+}

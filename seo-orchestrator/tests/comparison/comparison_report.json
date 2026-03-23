@@ -1,0 +1,836 @@
+{
+  "generated_at": "2026-03-14T14:13:29.886154Z",
+  "total_urls": 16,
+  "urls_with_issues": 16,
+  "avg_parity_score": 0.72,
+  "results": [
+    {
+      "url": "https://aceblend.com/",
+      "sf_present": true,
+      "js_render_divergence": false,
+      "c4ai": {
+        "url": "https://aceblend.com/",
+        "title": "Ace Blend",
+        "title_length": 9,
+        "meta_description": "Nature-based modern nutrition crafted for everybody who aims to enhance their everyday health in the 21st century. 100% result-oriented.",
+        "meta_description_length": 136,
+        "h1_1": "",
+        "h1_count": 0,
+        "h2_1": "Make nutrition\nwork for you.",
+        "h2_count": 12,
+        "canonical": "https://aceblend.com/",
+        "has_schema": true,
+        "schema_types": [
+          "Organization",
+          "WebSite"
+        ],
+        "internal_link_count": 44,
+        "word_count": 997
+      },
+      "sf": {
+        "url": "https://aceblend.com/",
+        "status_code": 200,
+        "title": "Ace Blend",
+        "title_length": 9,
+        "meta_description": "Nature-based modern nutrition crafted for everybody who aims to enhance their everyday health in the 21st century. 100% result-oriented.",
+        "meta_description_length": 136,
+        "h1_1": "",
+        "h1_count": 0,
+        "h2_1": "Make nutrition work for you.",
+        "h2_count": 2,
+        "canonical": "",
+        "indexability": "Indexable",
+        "word_count": 1628
+      },
+      "matches": [
+        "title_text",
+        "title_length",
+        "meta_description_presence",
+        "meta_length",
+        "h1_count",
+        "h2_count_skipped_sf_cap"
+      ],
+      "issues": [
+        "title_too_short (9 chars)",
+        "missing_h1"
+      ],
+      "parity_score": 0.71
+    },
+    {
+      "url": "https://cosmix.in/",
+      "sf_present": true,
+      "js_render_divergence": false,
+      "c4ai": {
+        "url": "https://cosmix.in/",
+        "title": "Cosmix – Premium Plant-Based Protein and Superfood Supplements",
+        "title_length": 62,
+        "meta_description": "Clinically-proven superfood solutions for every part of your health. Plant based supplements for mind and body. Loved and trusted by 80,000+. As seen in Vogue, Forbes, Grazia.",
+        "meta_description_length": 175,
+        "h1_1": "Prioritizing Holistic Health",
+        "h1_count": 1,
+        "h2_1": "COMMUNITY FAVOURITES",
+        "h2_count": 6,
+        "canonical": "https://cosmix.in/",
+        "has_schema": true,
+        "schema_types": [
+          "Organization",
+          "WebSite"
+        ],
+        "internal_link_count": 58,
+        "word_count": 3464
+      },
+      "sf": {
+        "url": "https://cosmix.in/",
+        "status_code": 200,
+        "title": "Cosmix – Premium Plant-Based Protein and Superfood Supplements",
+        "title_length": 62,
+        "meta_description": "Clinically-proven superfood solutions for every part of your health. Plant based supplements for mind and body. Loved and trusted by 80,000+. As seen in Vogue, Forbes, Grazia.",
+        "meta_description_length": 175,
+        "h1_1": "Prioritizing Holistic Health",
+        "h1_count": 1,
+        "h2_1": "COMMUNITY FAVOURITES",
+        "h2_count": 2,
+        "canonical": "https://cosmix.in/",
+        "indexability": "Indexable",
+        "word_count": 6340
+      },
+      "matches": [
+        "title_text",
+        "title_length",
+        "meta_description_presence",
+        "meta_length",
+        "h1_count",
+        "h1_text",
+        "h2_count_skipped_sf_cap",
+        "canonical"
+      ],
+      "issues": [
+        "title_too_long (62 chars)",
+        "meta_too_long (175 chars)"
+      ],
+      "parity_score": 0.78
+    },
+    {
+      "url": "https://kapiva.in/",
+      "sf_present": true,
+      "js_render_divergence": false,
+      "c4ai": {
+        "url": "https://kapiva.in/",
+        "title": "Kapiva - Buy Modern Ayurvedic Products Online for Complete Nutrition",
+        "title_length": 68,
+        "meta_description": "Kapiva offers the best quality modern ayurvedic nutrition products with natural ingredients and supplements online to improve your lifestyle. Buy Ayurvedic products online at the best prices.",
+        "meta_description_length": 191,
+        "h1_1": "",
+        "h1_count": 0,
+        "h2_1": "Shilajit Gold Resin",
+        "h2_count": 4,
+        "canonical": "",
+        "has_schema": false,
+        "schema_types": [],
+        "internal_link_count": 24,
+        "word_count": 28
+      },
+      "sf": {
+        "url": "https://kapiva.in/",
+        "status_code": 200,
+        "title": "Kapiva - Buy Modern Ayurvedic Products Online for Complete Nutrition",
+        "title_length": 68,
+        "meta_description": "Kapiva offers the best quality modern ayurvedic nutrition products with natural ingredients and supplements online to improve your lifestyle. Buy Ayurvedic products online at the best prices.",
+        "meta_description_length": 191,
+        "h1_1": "",
+        "h1_count": 0,
+        "h2_1": "Shilajit Gold Resin",
+        "h2_count": 2,
+        "canonical": "",
+        "indexability": "Indexable",
+        "word_count": 120
+      },
+      "matches": [
+        "title_text",
+        "title_length",
+        "meta_description_presence",
+        "meta_length",
+        "h1_count",
+        "h2_count_skipped_sf_cap"
+      ],
+      "issues": [
+        "title_too_long (68 chars)",
+        "meta_too_long (191 chars)",
+        "missing_h1"
+      ],
+      "parity_score": 0.62
+    },
+    {
+      "url": "https://kapiva.in/blood-sugar-chronic-care/dia-free-capsules-helps-manage-sugar-levels/",
+      "sf_present": true,
+      "js_render_divergence": true,
+      "c4ai": {
+        "url": "https://kapiva.in/blood-sugar-chronic-care/dia-free-capsules-helps-manage-sugar-levels/",
+        "title": "Dia Free Capsules: Helps Manage Sugar Levels",
+        "title_length": 44,
+        "meta_description": "",
+        "meta_description_length": 0,
+        "h1_1": "Dia Free Capsules: Helps Manage Sugar Levels",
+        "h1_count": 1,
+        "h2_1": "Dia Free Capsules: Helps Manage Sugar Levels",
+        "h2_count": 3,
+        "canonical": "https://kapiva.in/blood-sugar-chronic-care/dia-free-capsules-helps-manage-sugar-levels/",
+        "has_schema": true,
+        "schema_types": [
+          "?"
+        ],
+        "internal_link_count": 21,
+        "word_count": 178
+      },
+      "sf": {
+        "url": "https://kapiva.in/blood-sugar-chronic-care/dia-free-capsules-helps-manage-sugar-levels/",
+        "status_code": 200,
+        "title": "",
+        "title_length": 0,
+        "meta_description": "",
+        "meta_description_length": 0,
+        "h1_1": "",
+        "h1_count": 0,
+        "h2_1": "",
+        "h2_count": 0,
+        "canonical": "",
+        "indexability": "Indexable",
+        "word_count": 0
+      },
+      "matches": [
+        "meta_description_presence",
+        "h2_count_skipped_sf_cap"
+      ],
+      "issues": [
+        "js_render_divergence: SF missed JS-rendered content; crawl4ai correct"
+      ],
+      "parity_score": 0.5
+    },
+    {
+      "url": "https://kapiva.in/kapiva-dia-free-juice-1-l/",
+      "sf_present": true,
+      "js_render_divergence": true,
+      "c4ai": {
+        "url": "https://kapiva.in/kapiva-dia-free-juice-1-l/",
+        "title": "Buy Dia Free Juice 1 L Online for Maintaining Blood Sugar at Best Prices | Kapiva",
+        "title_length": 81,
+        "meta_description": "Shop Dia Free Juice forcontrolled Blood sugar, Reduced sugar cravings and Goodness of Giloy and get relief from Blood Sugar, inflammation, and insulin imbalance. Choose from a wide range of Ayurvedic Juices.",
+        "meta_description_length": 207,
+        "h1_1": "Dia Free Juice - Blood Sugar Management",
+        "h1_count": 1,
+        "h2_1": "Dia Free Juice - Blood Sugar Management",
+        "h2_count": 3,
+        "canonical": "https://kapiva.in/kapiva-dia-free-juice-1-l/",
+        "has_schema": true,
+        "schema_types": [
+          "?"
+        ],
+        "internal_link_count": 23,
+        "word_count": 365
+      },
+      "sf": {
+        "url": "https://kapiva.in/kapiva-dia-free-juice-1-l/",
+        "status_code": 200,
+        "title": "",
+        "title_length": 0,
+        "meta_description": "",
+        "meta_description_length": 0,
+        "h1_1": "",
+        "h1_count": 0,
+        "h2_1": "",
+        "h2_count": 0,
+        "canonical": "",
+        "indexability": "Indexable",
+        "word_count": 0
+      },
+      "matches": [
+        "h2_count_skipped_sf_cap"
+      ],
+      "issues": [
+        "js_render_divergence: SF missed JS-rendered content; crawl4ai correct",
+        "title_too_long (81 chars)",
+        "meta_too_long (207 chars)"
+      ],
+      "parity_score": 0.0
+    },
+    {
+      "url": "https://organicindia.com/products/sugar-balance-capsules",
+      "sf_present": true,
+      "js_render_divergence": false,
+      "c4ai": {
+        "url": "https://organicindia.com/products/sugar-balance-capsules",
+        "title": "Sugar Balance Capsules\n – Organic India",
+        "title_length": 39,
+        "meta_description": "Support your wellness naturally with Organic India's Sugar Balance supplements, made with certified organic herbs known to help maintain healthy energy levels and support overall metabolic wellness. Crafted with traditional Ayurvedic ingredients, Sugar Balance is ideal for those looking to support a balanced lifestyle",
+        "meta_description_length": 319,
+        "h1_1": "Sugar Balance Capsules",
+        "h1_count": 1,
+        "h2_1": "Your cart is empty",
+        "h2_count": 7,
+        "canonical": "https://organicindia.com/products/sugar-balance-capsules",
+        "has_schema": true,
+        "schema_types": [
+          "Organization",
+          "ProductGroup"
+        ],
+        "internal_link_count": 81,
+        "word_count": 238
+      },
+      "sf": {
+        "url": "https://organicindia.com/products/sugar-balance-capsules",
+        "status_code": 200,
+        "title": "Sugar Balance Capsules\n – Organic India",
+        "title_length": 39,
+        "meta_description": "Support your wellness naturally with Organic India's Sugar Balance supplements, made with certified organic herbs known to help maintain healthy energy levels and support overall metabolic wellness. Crafted with traditional Ayurvedic ingredients, Sugar Balance is ideal for those looking to support a balanced lifestyle",
+        "meta_description_length": 319,
+        "h1_1": "Sugar Balance Capsules",
+        "h1_count": 1,
+        "h2_1": "Your cart is empty",
+        "h2_count": 2,
+        "canonical": "https://organicindia.com/products/sugar-balance-capsules",
+        "indexability": "Indexable",
+        "word_count": 688
+      },
+      "matches": [
+        "title_text",
+        "title_length",
+        "meta_description_presence",
+        "meta_length",
+        "h1_count",
+        "h1_text",
+        "h2_count_skipped_sf_cap",
+        "canonical"
+      ],
+      "issues": [
+        "meta_too_long (319 chars)"
+      ],
+      "parity_score": 0.88
+    },
+    {
+      "url": "https://oziva.in/",
+      "sf_present": true,
+      "js_render_divergence": true,
+      "c4ai": {
+        "url": "https://oziva.in/",
+        "title": "OZiva | No.1 Choice for Clean, Plant based Nutrition & Beauty Products",
+        "title_length": 70,
+        "meta_description": "Buy OZiva's Clean, Plant based Products Online. Only Certified Clean Label brand in India by US CLP. Visit Now. Free Shipping.",
+        "meta_description_length": 126,
+        "h1_1": "",
+        "h1_count": 0,
+        "h2_1": "",
+        "h2_count": 0,
+        "canonical": "https://www.oziva.in/",
+        "has_schema": true,
+        "schema_types": [
+          "BreadcrumbList",
+          "WebSite",
+          "Organization"
+        ],
+        "internal_link_count": 0,
+        "word_count": 9
+      },
+      "sf": {
+        "url": "https://oziva.in/",
+        "status_code": 301,
+        "title": "",
+        "title_length": 0,
+        "meta_description": "",
+        "meta_description_length": 0,
+        "h1_1": "",
+        "h1_count": 0,
+        "h2_1": "",
+        "h2_count": 0,
+        "canonical": "",
+        "indexability": "Non-Indexable",
+        "word_count": 0
+      },
+      "matches": [
+        "h1_count",
+        "h2_count_skipped_sf_cap"
+      ],
+      "issues": [
+        "js_render_divergence: SF missed JS-rendered content; crawl4ai correct",
+        "title_too_long (70 chars)",
+        "missing_h1"
+      ],
+      "parity_score": 0.25
+    },
+    {
+      "url": "https://wellbeingnutrition.com/",
+      "sf_present": true,
+      "js_render_divergence": false,
+      "c4ai": {
+        "url": "https://wellbeingnutrition.com/",
+        "title": "Wellbeing Nutrition India - Health and Beauty Supplements Online",
+        "title_length": 64,
+        "meta_description": "Welcome to Wellbeing Nutrition! India’s first one-stop-shop for organic, whole foods, and multivitamin supplements. Begin your journey to better health today.",
+        "meta_description_length": 158,
+        "h1_1": "Wellbeing Nutrition",
+        "h1_count": 1,
+        "h2_1": "Grand Summer Sale Starts in:",
+        "h2_count": 10,
+        "canonical": "https://wellbeingnutrition.com/",
+        "has_schema": true,
+        "schema_types": [
+          "WebSite",
+          "Organization"
+        ],
+        "internal_link_count": 80,
+        "word_count": 401
+      },
+      "sf": {
+        "url": "https://wellbeingnutrition.com/",
+        "status_code": 200,
+        "title": "Wellbeing Nutrition India - Health and Beauty Supplements Online",
+        "title_length": 64,
+        "meta_description": "Welcome to Wellbeing Nutrition! India’s first one-stop-shop for organic, whole foods, and multivitamin supplements. Begin your journey to better health today.",
+        "meta_description_length": 158,
+        "h1_1": "Wellbeing Nutrition",
+        "h1_count": 1,
+        "h2_1": "Grand Summer Sale Starts in:",
+        "h2_count": 2,
+        "canonical": "https://wellbeingnutrition.com/",
+        "indexability": "Indexable",
+        "word_count": 1408
+      },
+      "matches": [
+        "title_text",
+        "title_length",
+        "meta_description_presence",
+        "meta_length",
+        "h1_count",
+        "h1_text",
+        "h2_count_skipped_sf_cap",
+        "canonical"
+      ],
+      "issues": [
+        "title_too_long (64 chars)"
+      ],
+      "parity_score": 0.88
+    },
+    {
+      "url": "https://wellbeingnutrition.com/products/diabetes-care-slow",
+      "sf_present": true,
+      "js_render_divergence": false,
+      "c4ai": {
+        "url": "https://wellbeingnutrition.com/products/diabetes-care-slow",
+        "title": "Slow Diabetes Care Capsule - Control Blood Sugar (Up to 30%)",
+        "title_length": 60,
+        "meta_description": "Buy Slow Diabetes Care capsule with Reducose® by Wellbeing Nutrition. Say goodbye to blood sugar spikes! Slow Diabetes Care's natural blend helps manage blood sugar, boost insulin sensitivity, and support HbA1C levels.",
+        "meta_description_length": 218,
+        "h1_1": "Diabetes Care Slow",
+        "h1_count": 1,
+        "h2_1": "Anti-Spike Formula for Glucose & Insulin Spikes",
+        "h2_count": 11,
+        "canonical": "https://wellbeingnutrition.com/products/diabetes-care-slow",
+        "has_schema": true,
+        "schema_types": [
+          "WebSite",
+          "Organization",
+          "BreadcrumbList",
+          "FAQPage",
+          "Product"
+        ],
+        "internal_link_count": 87,
+        "word_count": 382
+      },
+      "sf": {
+        "url": "https://wellbeingnutrition.com/products/diabetes-care-slow",
+        "status_code": 200,
+        "title": "Slow Diabetes Care Capsule - Control Blood Sugar (Up to 30%)",
+        "title_length": 60,
+        "meta_description": "Buy Slow Diabetes Care capsule with Reducose® by Wellbeing Nutrition. Say goodbye to blood sugar spikes! Slow Diabetes Care's natural blend helps manage blood sugar, boost insulin sensitivity, and support HbA1C levels.",
+        "meta_description_length": 218,
+        "h1_1": "Diabetes Care Slow",
+        "h1_count": 1,
+        "h2_1": "Anti-Spike Formula for Glucose & Insulin Spikes",
+        "h2_count": 2,
+        "canonical": "https://wellbeingnutrition.com/products/diabetes-care-slow",
+        "indexability": "Indexable",
+        "word_count": 2599
+      },
+      "matches": [
+        "title_text",
+        "title_length",
+        "meta_description_presence",
+        "meta_length",
+        "h1_count",
+        "h1_text",
+        "h2_count_skipped_sf_cap",
+        "canonical"
+      ],
+      "issues": [
+        "meta_too_long (218 chars)"
+      ],
+      "parity_score": 0.88
+    },
+    {
+      "url": "https://www.ecowellonline.com/",
+      "sf_present": true,
+      "js_render_divergence": false,
+      "c4ai": {
+        "url": "https://www.ecowellonline.com/",
+        "title": "Premium Wellness Supplements & Functional Nutrition | Ecowell\n – Ecowell Health and Beauty Private Limited",
+        "title_length": 106,
+        "meta_description": "Sign up to receive 5% off on your first order. Shop science-backed wellness supplements and functional nutrition products in India. Premium quality, transparent ingredients, fast delivery. Transform your health with Ecowell.",
+        "meta_description_length": 224,
+        "h1_1": "Ecowell PowerStix Himalayan Shilajit Honey Sticks – Energy & Stamina Support",
+        "h1_count": 1,
+        "h2_1": "Shop Our Reels",
+        "h2_count": 7,
+        "canonical": "https://www.ecowellonline.com/",
+        "has_schema": false,
+        "schema_types": [],
+        "internal_link_count": 41,
+        "word_count": 435
+      },
+      "sf": {
+        "url": "https://www.ecowellonline.com/",
+        "status_code": 200,
+        "title": "Premium Wellness Supplements & Functional Nutrition | Ecowell\n – Ecowell Health and Beauty Private Limited",
+        "title_length": 106,
+        "meta_description": "Sign up to receive 5% off on your first order. Shop science-backed wellness supplements and functional nutrition products in India. Premium quality, transparent ingredients, fast delivery. Transform your health with Ecowell.",
+        "meta_description_length": 224,
+        "h1_1": "Ecowell PowerStix Himalayan Shilajit Honey Sticks – Energy & Stamina Support",
+        "h1_count": 1,
+        "h2_1": "Shop Our Reels",
+        "h2_count": 2,
+        "canonical": "https://www.ecowellonline.com/",
+        "indexability": "Indexable",
+        "word_count": 1966
+      },
+      "matches": [
+        "title_text",
+        "title_length",
+        "meta_description_presence",
+        "meta_length",
+        "h1_count",
+        "h1_text",
+        "h2_count_skipped_sf_cap",
+        "canonical"
+      ],
+      "issues": [
+        "title_too_long (106 chars)",
+        "meta_too_long (224 chars)"
+      ],
+      "parity_score": 0.78
+    },
+    {
+      "url": "https://www.ecowellonline.com/products/anti-diabetic-powder-diabevita-sugar-control",
+      "sf_present": true,
+      "js_render_divergence": false,
+      "c4ai": {
+        "url": "https://www.ecowellonline.com/products/anti-diabetic-powder-diabevita-sugar-control",
+        "title": "Anti Diabetic Powder | Diabevita Sugar Control Supplement\n – Ecowell Health and Beauty Private Limited",
+        "title_length": 102,
+        "meta_description": "Premium anti diabetic powder with natural herbal extracts. Diabevita Sugar Control Supplement help in Type 2 diabetes and support to maintain Blood sugar.",
+        "meta_description_length": 154,
+        "h1_1": "Diabevita Sugar Control Powder – Herbal Support for Healthy Blood Sugar",
+        "h1_count": 1,
+        "h2_1": "WHAT TO EXPECT.",
+        "h2_count": 9,
+        "canonical": "https://www.ecowellonline.com/products/anti-diabetic-powder-diabevita-sugar-control",
+        "has_schema": true,
+        "schema_types": [
+          "Product",
+          "Product"
+        ],
+        "internal_link_count": 38,
+        "word_count": 670
+      },
+      "sf": {
+        "url": "https://www.ecowellonline.com/products/anti-diabetic-powder-diabevita-sugar-control",
+        "status_code": 200,
+        "title": "Anti Diabetic Powder | Diabevita Sugar Control Supplement\n – Ecowell Health and Beauty Private Limited",
+        "title_length": 102,
+        "meta_description": "Premium anti diabetic powder with natural herbal extracts. Diabevita Sugar Control Supplement help in Type 2 diabetes and support to maintain Blood sugar.",
+        "meta_description_length": 154,
+        "h1_1": "Diabevita Sugar Control Powder – Herbal Support for Healthy Blood Sugar",
+        "h1_count": 1,
+        "h2_1": "WHAT TO EXPECT.",
+        "h2_count": 2,
+        "canonical": "https://www.ecowellonline.com/products/anti-diabetic-powder-diabevita-sugar-control",
+        "indexability": "Indexable",
+        "word_count": 1814
+      },
+      "matches": [
+        "title_text",
+        "title_length",
+        "meta_description_presence",
+        "meta_length",
+        "h1_count",
+        "h1_text",
+        "h2_count_skipped_sf_cap",
+        "canonical"
+      ],
+      "issues": [
+        "title_too_long (102 chars)"
+      ],
+      "parity_score": 0.88
+    },
+    {
+      "url": "https://www.ecowellonline.com/products/ecowell-marine-collagen-powder",
+      "sf_present": true,
+      "js_render_divergence": false,
+      "c4ai": {
+        "url": "https://www.ecowellonline.com/products/ecowell-marine-collagen-powder",
+        "title": "Ecowell Skin Power | Marine Collagen for Skin Glow & Joints\n – Ecowell Health and Beauty Private Limited",
+        "title_length": 104,
+        "meta_description": "Marine collagen powder (orange) with 5g hydrolyzed peptides Type I & III. Supports skin glow, hair & nails, joint flexibility. FSSAI compliant.",
+        "meta_description_length": 143,
+        "h1_1": "Ecowell Skin Power Marine Collagen Powder (Orange) — 5g Hydrolyzed Type I & III Collagen Peptides for Skin Glow, Anti-Aging & Joint Support",
+        "h1_count": 1,
+        "h2_1": "Science Behind Skin Power",
+        "h2_count": 10,
+        "canonical": "https://www.ecowellonline.com/products/ecowell-marine-collagen-powder",
+        "has_schema": true,
+        "schema_types": [
+          "Product",
+          "Product"
+        ],
+        "internal_link_count": 38,
+        "word_count": 752
+      },
+      "sf": {
+        "url": "https://www.ecowellonline.com/products/ecowell-marine-collagen-powder",
+        "status_code": 200,
+        "title": "Ecowell Skin Power | Marine Collagen for Skin Glow & Joints\n – Ecowell Health and Beauty Private Limited",
+        "title_length": 104,
+        "meta_description": "Marine collagen powder (orange) with 5g hydrolyzed peptides Type I & III. Supports skin glow, hair & nails, joint flexibility. FSSAI compliant.",
+        "meta_description_length": 143,
+        "h1_1": "Ecowell Skin Power Marine Collagen Powder (Orange) — 5g Hydrolyzed Type I & III Collagen Peptides for Skin Glow, Anti-Aging & Joint Support",
+        "h1_count": 1,
+        "h2_1": "Science Behind Skin Power",
+        "h2_count": 2,
+        "canonical": "https://www.ecowellonline.com/products/ecowell-marine-collagen-powder",
+        "indexability": "Indexable",
+        "word_count": 2277
+      },
+      "matches": [
+        "title_text",
+        "title_length",
+        "meta_description_presence",
+        "meta_length",
+        "h1_count",
+        "h1_text",
+        "h2_count_skipped_sf_cap",
+        "canonical"
+      ],
+      "issues": [
+        "title_too_long (104 chars)"
+      ],
+      "parity_score": 0.88
+    },
+    {
+      "url": "https://www.ecowellonline.com/products/ecowell-shilajit-resin",
+      "sf_present": true,
+      "js_render_divergence": false,
+      "c4ai": {
+        "url": "https://www.ecowellonline.com/products/ecowell-shilajit-resin",
+        "title": "Himalayan Shilajit Resin | Premium Testosterone Supplement\n – Ecowell Health and Beauty Private Limited",
+        "title_length": 103,
+        "meta_description": "Premium Himalayan Shilajit Resin supplement. Pure fulvic acid & 80+ trace minerals. Lab-tested quality. Stamina & wellness support.",
+        "meta_description_length": 131,
+        "h1_1": "Ecowell Pure Himalayan Shilajit Resin – Lab Tested & Mineral Rich",
+        "h1_count": 1,
+        "h2_1": "Science Behind Ecowell Shilajit",
+        "h2_count": 7,
+        "canonical": "https://www.ecowellonline.com/products/ecowell-shilajit-resin",
+        "has_schema": true,
+        "schema_types": [
+          "Product"
+        ],
+        "internal_link_count": 38,
+        "word_count": 291
+      },
+      "sf": {
+        "url": "https://www.ecowellonline.com/products/ecowell-shilajit-resin",
+        "status_code": 200,
+        "title": "Himalayan Shilajit Resin | Premium Testosterone Supplement\n – Ecowell Health and Beauty Private Limited",
+        "title_length": 103,
+        "meta_description": "Premium Himalayan Shilajit Resin supplement. Pure fulvic acid & 80+ trace minerals. Lab-tested quality. Stamina & wellness support.",
+        "meta_description_length": 131,
+        "h1_1": "Ecowell Pure Himalayan Shilajit Resin – Lab Tested & Mineral Rich",
+        "h1_count": 1,
+        "h2_1": "Science Behind Ecowell Shilajit",
+        "h2_count": 2,
+        "canonical": "https://www.ecowellonline.com/products/ecowell-shilajit-resin",
+        "indexability": "Indexable",
+        "word_count": 1392
+      },
+      "matches": [
+        "title_text",
+        "title_length",
+        "meta_description_presence",
+        "meta_length",
+        "h1_count",
+        "h1_text",
+        "h2_count_skipped_sf_cap",
+        "canonical"
+      ],
+      "issues": [
+        "title_too_long (103 chars)"
+      ],
+      "parity_score": 0.88
+    },
+    {
+      "url": "https://www.ecowellonline.com/products/himalayan-shilajit-honey-stick-energy-booster",
+      "sf_present": true,
+      "js_render_divergence": false,
+      "c4ai": {
+        "url": "https://www.ecowellonline.com/products/himalayan-shilajit-honey-stick-energy-booster",
+        "title": "Himalayan Shilajit Honey Stick | Energy and Stamina booster\n – Ecowell Health and Beauty Private Limited",
+        "title_length": 104,
+        "meta_description": "Fuel your day with our Himalayan Shilajit Honey Stick Energy Booster, a perfect blend of natural energy from shilajit and organic honey.",
+        "meta_description_length": 136,
+        "h1_1": "Ecowell PowerStix Himalayan Shilajit Honey Sticks – Energy & Stamina Support",
+        "h1_count": 1,
+        "h2_1": "Ingredients",
+        "h2_count": 8,
+        "canonical": "https://www.ecowellonline.com/products/himalayan-shilajit-honey-stick-energy-booster",
+        "has_schema": true,
+        "schema_types": [
+          "Product"
+        ],
+        "internal_link_count": 38,
+        "word_count": 337
+      },
+      "sf": {
+        "url": "https://www.ecowellonline.com/products/himalayan-shilajit-honey-stick-energy-booster",
+        "status_code": 200,
+        "title": "Himalayan Shilajit Honey Stick | Energy and Stamina booster\n – Ecowell Health and Beauty Private Limited",
+        "title_length": 104,
+        "meta_description": "Fuel your day with our Himalayan Shilajit Honey Stick Energy Booster, a perfect blend of natural energy from shilajit and organic honey.",
+        "meta_description_length": 136,
+        "h1_1": "Ecowell PowerStix Himalayan Shilajit Honey Sticks – Energy & Stamina Support",
+        "h1_count": 1,
+        "h2_1": "Ingredients",
+        "h2_count": 2,
+        "canonical": "https://www.ecowellonline.com/products/himalayan-shilajit-honey-stick-energy-booster",
+        "indexability": "Indexable",
+        "word_count": 1385
+      },
+      "matches": [
+        "title_text",
+        "title_length",
+        "meta_description_presence",
+        "meta_length",
+        "h1_count",
+        "h1_text",
+        "h2_count_skipped_sf_cap",
+        "canonical"
+      ],
+      "issues": [
+        "title_too_long (104 chars)"
+      ],
+      "parity_score": 0.88
+    },
+    {
+      "url": "https://www.ecowellonline.com/products/product-ecowell-plant-protein",
+      "sf_present": true,
+      "js_render_divergence": false,
+      "c4ai": {
+        "url": "https://www.ecowellonline.com/products/product-ecowell-plant-protein",
+        "title": "Ecovita Vegan Plant Protein Powder – 24.6g Protein with 5-Enzyme Diges\n – Ecowell Health and Beauty Private Limited",
+        "title_length": 115,
+        "meta_description": "Buy Ecovita Plant Protein Powder - India's #1 vegan protein with 24.6g complete protein, digestive enzymes, zero sugar. FDA licensed, FSSAI approved.",
+        "meta_description_length": 149,
+        "h1_1": "Ecovita Vegan Plant Protein Powder – 24.6g Protein with 5-Enzyme Digestive Blend",
+        "h1_count": 1,
+        "h2_1": "Built for Women Who Want Strength, Energy and Better Nutrition",
+        "h2_count": 10,
+        "canonical": "https://www.ecowellonline.com/products/product-ecowell-plant-protein",
+        "has_schema": true,
+        "schema_types": [
+          "Product",
+          "Product"
+        ],
+        "internal_link_count": 38,
+        "word_count": 1497
+      },
+      "sf": {
+        "url": "https://www.ecowellonline.com/products/product-ecowell-plant-protein",
+        "status_code": 200,
+        "title": "Ecovita Vegan Plant Protein Powder – 24.6g Protein with 5-Enzyme Diges\n – Ecowell Health and Beauty Private Limited",
+        "title_length": 115,
+        "meta_description": "Buy Ecovita Plant Protein Powder - India's #1 vegan protein with 24.6g complete protein, digestive enzymes, zero sugar. FDA licensed, FSSAI approved.",
+        "meta_description_length": 149,
+        "h1_1": "Ecovita Vegan Plant Protein Powder – 24.6g Protein with 5-Enzyme Digestive Blend",
+        "h1_count": 1,
+        "h2_1": "Built for Women Who Want Strength, Energy and Better Nutrition",
+        "h2_count": 2,
+        "canonical": "https://www.ecowellonline.com/products/product-ecowell-plant-protein",
+        "indexability": "Indexable",
+        "word_count": 2811
+      },
+      "matches": [
+        "title_text",
+        "title_length",
+        "meta_description_presence",
+        "meta_length",
+        "h1_count",
+        "h1_text",
+        "h2_count_skipped_sf_cap",
+        "canonical"
+      ],
+      "issues": [
+        "title_too_long (115 chars)"
+      ],
+      "parity_score": 0.88
+    },
+    {
+      "url": "https://www.ecowellonline.com/products/stamina-booster-formula-for-men",
+      "sf_present": true,
+      "js_render_divergence": false,
+      "c4ai": {
+        "url": "https://www.ecowellonline.com/products/stamina-booster-formula-for-men",
+        "title": "Stamina Booster Testosterone Support | Enhance Energy & Vitality\n – Ecowell Health and Beauty Private Limited",
+        "title_length": 109,
+        "meta_description": "Stamina Booster formulated for men's daily energy and vitality. Natural wellness supplement with Ashwagandha, Gokhru & herbal extracts. FSSAI approved.",
+        "meta_description_length": 151,
+        "h1_1": "Stamina Booster Powder for Men – Energy & Vitality Support",
+        "h1_count": 1,
+        "h2_1": "Science Behind Stamina Booster",
+        "h2_count": 9,
+        "canonical": "https://www.ecowellonline.com/products/stamina-booster-formula-for-men",
+        "has_schema": true,
+        "schema_types": [
+          "Product",
+          "Product"
+        ],
+        "internal_link_count": 38,
+        "word_count": 1320
+      },
+      "sf": {
+        "url": "https://www.ecowellonline.com/products/stamina-booster-formula-for-men",
+        "status_code": 200,
+        "title": "Stamina Booster Testosterone Support | Enhance Energy & Vitality\n – Ecowell Health and Beauty Private Limited",
+        "title_length": 109,
+        "meta_description": "Stamina Booster formulated for men's daily energy and vitality. Natural wellness supplement with Ashwagandha, Gokhru & herbal extracts. FSSAI approved.",
+        "meta_description_length": 151,
+        "h1_1": "Stamina Booster Powder for Men – Energy & Vitality Support",
+        "h1_count": 1,
+        "h2_1": "Science Behind Stamina Booster",
+        "h2_count": 2,
+        "canonical": "https://www.ecowellonline.com/products/stamina-booster-formula-for-men",
+        "indexability": "Indexable",
+        "word_count": 2600
+      },
+      "matches": [
+        "title_text",
+        "title_length",
+        "meta_description_presence",
+        "meta_length",
+        "h1_count",
+        "h1_text",
+        "h2_count_skipped_sf_cap",
+        "canonical"
+      ],
+      "issues": [
+        "title_too_long (109 chars)"
+      ],
+      "parity_score": 0.88
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "title": "Q1 2026 Strategy Brief",
+    "subtitle": "Quarterly Planning Document",
+    "subject": "Acme Corp",
+    "date": "2026-03-10",
+    "template": "v1-minimal"
+  },
+  "header": {
+    "left": "Acme Corp — Q1 2026 Strategy",
+    "right": "Confidential"
+  },
+  "footer": {
+    "left": "Internal Use Only",
+    "center": "© 2026 Acme Corp",
+    "right": "Page {n} of {total}"
+  },
+  "sections": [
+    {
+      "title": "Executive Summary",
+      "content": "This brief outlines the **strategic priorities** for Q1 2026 across three focus areas: market expansion, operational efficiency, and product development.\n\nKey outcomes expected by end of quarter:\n\n- Launch in two new regional markets\n- Reduce operational cost by 12%\n- Ship v2.0 of the core product\n\n> The single biggest risk this quarter is execution velocity. Everything else is secondary.",
+      "break_before": false
+    },
+    {
+      "title": "Market Analysis",
+      "subtitle": "Competitive Landscape",
+      "content": "## Key Findings\n\nThe addressable market grew **18% YoY** in 2025. Three competitors have entered the mid-market segment since November.\n\n| Competitor | Market Share | Key Differentiator |\n|---|---|---|\n| Alpha Co | 34% | Price leadership |\n| Beta Ltd | 22% | Enterprise integrations |\n| Gamma Inc | 11% | UX quality |\n\n## Our Position\n\nWe hold a defensible position in the premium segment. The risk is commoditization from below as Alpha Co improves quality.",
+      "break_before": true
+    },
+    {
+      "title": "Operational Plan",
+      "subtitle": "Q1 Initiatives",
+      "content": "## Priority 1 — Market Expansion\n\nTarget markets: Southeast Asia (Singapore, KL) and Eastern Europe (Warsaw, Prague).\n\nRequired actions:\n\n1. Legal entity registration by Feb 28\n2. Hire 2 regional account managers by Mar 15\n3. Localize product for regional compliance by Mar 31\n\n## Priority 2 — Cost Reduction\n\nFocus areas: cloud infrastructure (projected 8% saving) and vendor contract renegotiation (projected 4% saving).",
+      "break_before": true
+    },
+    {
+      "title": "Risks & Mitigations",
+      "content": "The following risks have been identified and require active monitoring:\n\n1. **Hiring velocity** — Talent market is tight. Mitigation: engage two specialist recruiters by Jan 15.\n2. **Regulatory delay** — Eastern Europe entity registration may take 60–90 days. Mitigation: start process immediately, soft-launch with partner entity.\n3. **Competitor response** — Alpha Co may accelerate quality roadmap. Mitigation: monitor product releases monthly, maintain 6-month feature lead.",
+      "break_before": false
+    }
+  ]
+}

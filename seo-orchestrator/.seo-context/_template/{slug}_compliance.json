@@ -1,0 +1,177 @@
+{
+  "_meta": {
+    "product": "<Product Display Name>",
+    "product_slug": "<slug>",
+    "agents": ["EEATAgent", "PsychologyAgent", "ProgrammaticGenerator", "SynthesisAgent"],
+    "purpose": "Compliance rules, danger zone keywords, safe phrasings, and mandatory disclaimers for all content generation",
+    "regulatory_frameworks": [
+      "<Applicable framework 1 e.g. FSSAI guidelines>",
+      "<Applicable framework 2 e.g. ASCI advertising code>",
+      "<Applicable framework 3 e.g. Country-specific nutraceutical labeling standards>"
+    ],
+    "note": "ALL agents generating content must validate against this file before output"
+  },
+
+  "mandatory_disclaimer": {
+    "text": "<Standard disclaimer — e.g. 'Consult a healthcare professional before starting any supplement, especially if pregnant, nursing, or taking medication.'>",
+    "placement": [
+      "<every product page (above fold + near CTA + in FAQ)>",
+      "<every blog post (intro + conclusion)>",
+      "<every FAQ answer involving medication interaction>"
+    ],
+    "additional_warnings": {
+      "pregnancy": "<NOT RECOMMENDED during pregnancy or breastfeeding without doctor approval.>",
+      "children": "<Keep away from children. Formulated for adults 18+ only.>",
+      "<condition_1>": "<Do NOT use if you have [condition] without [specialist] approval.>",
+      "medication_users": "<Always consult your doctor before combining with prescription medications.>"
+    }
+  },
+
+  "safe_language": {
+    "approved_verbs": [
+      "supports",
+      "may help maintain",
+      "contributes to",
+      "is associated with",
+      "helps maintain",
+      "may support"
+    ],
+    "approved_phrases": [
+      "<supports healthy [primary benefit]>",
+      "<supports healthy [secondary benefit]>",
+      "<complements prescribed medications and lifestyle changes>",
+      "<traditionally used to support>",
+      "<evidence-backed ingredient>",
+      "<consistent with conventional [condition] management>"
+    ],
+    "claim_to_safe_rephrasing": [
+      {"avoid": "<cures [condition]>", "use": "<supports healthy [outcome]>"},
+      {"avoid": "<treats [symptom]>", "use": "<supports healthy [outcome]>"},
+      {"avoid": "<prevents [condition]>", "use": "<supports [related health goal] alongside diet and exercise>"},
+      {"avoid": "<lowers [metric]>", "use": "<supports healthy [metric]>"},
+      {"avoid": "<reverses [condition]>", "use": "<may support [positive function]>"},
+      {"avoid": "<replaces medication>", "use": "<complements prescribed treatment — never replaces it>"},
+      {"avoid": "<controls [symptom]>", "use": "<supports healthy [outcome]>"},
+      {"avoid": "<alternative to [drug]>", "use": "<complementary to prescribed treatment>"},
+      {"avoid": "<natural [drug equivalent]>", "use": "<supports [function] naturally>"}
+    ]
+  },
+
+  "danger_zone_keywords": {
+    "absolute_prohibited": {
+      "description": "Never use these in any content, ad copy, or FAQ — legal/regulatory violation risk",
+      "keywords": [
+        "cures", "treats", "prevents", "reverses", "heals", "eliminates",
+        "eradicates", "fixes", "guaranteed", "100% effective",
+        "clinically proven to cure", "alternative to <drug>",
+        "stop taking medicine", "replace medication", "medication replacement"
+      ]
+    },
+    "high_risk_monitor": {
+      "description": "Use with extreme caution — require 'complement not replace' + physician consultation framing",
+      "keywords": [
+        "<vs [medication name]>",
+        "<alternative to [drug category] medicine>",
+        "<natural replacement for [drug]>",
+        "<without medication>",
+        "<stop medication>"
+      ],
+      "required_framing": "Always include: 'Consult your doctor' + 'complementary not replacement'"
+    },
+    "ad_negative_keywords": {
+      "trademark_brand_conflicts": [
+        "<competitor drug brand 1>",
+        "<competitor drug brand 2>",
+        "<generic drug name>"
+      ],
+      "medical_procedure_terms": [
+        "<surgery type>",
+        "<medical device>",
+        "<clinical procedure>"
+      ],
+      "dangerous_claims": [
+        "cure", "treat", "prevent", "reverse",
+        "medication replacement", "stop taking medicine", "replacement for <drug>"
+      ],
+      "unrelated_niches": [
+        "<condition variant you do NOT target e.g. Type 1 diabetes>",
+        "<complication you do NOT target e.g. diabetic retinopathy>"
+      ],
+      "format_mismatches": [
+        "<formats you don't sell e.g. juice, tablet, capsule, injection>"
+      ],
+      "competitor_brands": [
+        "<Competitor Brand 1>",
+        "<Competitor Brand 2>"
+      ],
+      "price_sensitive_monitor": {
+        "keywords": ["free", "cheap", "discount", "coupon"],
+        "note": "<High click volume but low conversion — suppress unless running seasonal discount campaign>"
+      }
+    }
+  },
+
+  "eeat_trust_signals": {
+    "required_on_product_page": [
+      "<Certification badge 1 e.g. US FDA-Registered Facility>",
+      "<Certification badge 2 e.g. GMP Certified>",
+      "<Lab tested / Third-party verified>",
+      "<Regulatory compliance badge e.g. FSSAI compliant>",
+      "<Formulation quality claim e.g. Standardised extracts>",
+      "<Clinically relevant dosages stated>",
+      "<Clean label claims e.g. Non-GMO, Gluten-Free, No added sugar>",
+      "<Social proof schema: AggregateRating (target 4.5+ stars, 50+ reviews)>"
+    ],
+    "content_authority_signals": [
+      "<Research citation strategy e.g. PubMed links for key ingredients>",
+      "<Mechanism explanations (not just benefit claims)>",
+      "<Transparent extract percentages>",
+      "<Dosage timing rationale>",
+      "<Author bio on blog posts — qualified professional preferred>"
+    ],
+    "missing_to_acquire": [
+      "<Certification you plan to get>",
+      "<Partnership type e.g. doctor recommendation programme>",
+      "<Study or clinical evidence you plan to commission>"
+    ]
+  },
+
+  "ad_copy_compliance": {
+    "approved_headline_examples": [
+      "<Product Name> | <Safe benefit phrasing> | <Format>",
+      "<Key ingredients list> | <Dosage angle>",
+      "<Certification> | <Formulation quality claim>",
+      "<Informational angle — no product name>"
+    ],
+    "prohibited_headline_patterns": [
+      "Cure your <condition>",
+      "<Action verb> <metric> fast",
+      "Reverse <condition>",
+      "Stop taking medication",
+      "Proven to treat"
+    ],
+    "approved_description_examples": [
+      "<Nutraceutical format description. Key ingredients. Size/serving. Clean label claims.>",
+      "<Dosage timing instruction. Complements diet & exercise. Safety disclaimer in short form.>"
+    ]
+  },
+
+  "positioning_guardrails": {
+    "brand_is_not": [
+      "<List what the brand is NOT positioned as — avoid confusion with competitors>",
+      "<e.g. Not an ayurvedic medicine brand>",
+      "<e.g. Not a gym/sports performance brand>"
+    ],
+    "brand_is": [
+      "<List what the brand IS — clear positive positioning>",
+      "<e.g. Modern nutraceutical brand built on standardised extracts>",
+      "<e.g. Science-first, transparent, educational>"
+    ],
+    "product_specific_guardrails": [
+      "<Format-specific guardrail e.g. Powder format only — never position as tablet equivalent>",
+      "<Complementary positioning e.g. Complementary to medication — never as replacement>",
+      "<Target condition scope e.g. Type 2 + prediabetes — not Type 1 or gestational>",
+      "<Competitive positioning rule e.g. Do NOT compete on price with [competitor] — compete on quality>"
+    ]
+  }
+}

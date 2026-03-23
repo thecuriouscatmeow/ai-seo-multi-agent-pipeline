@@ -1,0 +1,133 @@
+{
+  "_meta": {
+    "product": "Diabevita",
+    "product_slug": "diabevita",
+    "agents": ["EEATAgent", "PsychologyAgent", "ProgrammaticGenerator", "SynthesisAgent"],
+    "purpose": "Compliance rules, danger zone keywords, safe phrasings, and mandatory disclaimers for all content generation",
+    "regulatory_frameworks": ["FSSAI guidelines","ASCI advertising code","Indian Nutraceutical labeling standards"],
+    "note": "ALL agents generating content must validate against this file before output"
+  },
+  "mandatory_disclaimer": {
+    "text": "Consult a healthcare professional before starting any supplement, especially if pregnant, nursing, or taking medication.",
+    "placement": ["every product page (above fold + near CTA + in FAQ)","every blog post (intro + conclusion)","every FAQ answer involving medication interaction"],
+    "additional_warnings": {
+      "pregnancy": "NOT RECOMMENDED during pregnancy or breastfeeding without doctor approval.",
+      "children": "Keep away from children. Formulated for adults 18+ only.",
+      "kidney_disease": "Do NOT use if you have kidney disease without nephrologist approval.",
+      "medication_users": "Always consult your doctor before combining with prescription medications."
+    }
+  },
+  "safe_language": {
+    "approved_verbs": ["supports","may help maintain","contributes to","is associated with","helps maintain","may support"],
+    "approved_phrases": [
+      "supports healthy blood sugar",
+      "supports healthy glucose metabolism",
+      "supports insulin sensitivity",
+      "supports energy metabolism",
+      "complements prescribed medications and lifestyle changes",
+      "traditionally used to support",
+      "evidence-backed ingredient",
+      "consistent with conventional diabetes management"
+    ],
+    "claim_to_safe_rephrasing": [
+      {"avoid":"cures diabetes","use":"supports healthy glucose metabolism"},
+      {"avoid":"treats high blood sugar","use":"supports healthy blood sugar levels"},
+      {"avoid":"prevents diabetes","use":"supports metabolic health alongside diet and exercise"},
+      {"avoid":"lowers blood sugar","use":"supports healthy blood sugar"},
+      {"avoid":"reverses insulin resistance","use":"may support insulin sensitivity"},
+      {"avoid":"replaces medication","use":"complements prescribed treatment — never replaces it"},
+      {"avoid":"controls blood sugar","use":"supports healthy blood sugar balance"},
+      {"avoid":"fixes your diabetes","use":"supports your body's natural glucose regulation"},
+      {"avoid":"treats erectile dysfunction","use":"supports intimate wellness"},
+      {"avoid":"alternative to metformin","use":"complementary to prescribed treatment"},
+      {"avoid":"natural insulin","use":"supports insulin function naturally"},
+      {"avoid":"normalises glucose","use":"supports healthy glucose levels"}
+    ]
+  },
+  "danger_zone_keywords": {
+    "absolute_prohibited": {
+      "description": "Never use these in any content, ad copy, or FAQ — legal/regulatory violation risk",
+      "keywords": ["cures","treats","prevents","reverses","heals","eliminates","eradicates","fixes","guaranteed","100% effective","clinically proven to cure","alternative to insulin","stop taking medicine","replace medication","medication replacement"]
+    },
+    "high_risk_monitor": {
+      "description": "Use with extreme caution — require 'complement not replace' + physician consultation framing",
+      "keywords": ["vs metformin","alternative to diabetes medicine","natural replacement for insulin","without medication","stop medication"],
+      "required_framing": "Always include: 'Consult your doctor' + 'complementary not replacement'"
+    },
+    "ad_negative_keywords": {
+      "trademark_brand_conflicts": ["glucophage","metformin","insulin","acarbose","januvia","glipizide","amaryl"],
+      "medical_procedure_terms": ["surgery","transplant","dialysis","amputation","insulin pump","continuous glucose monitor","CGM"],
+      "dangerous_claims": ["cure","treat","prevent","reverse","medication replacement","stop taking medicine","replacement for insulin"],
+      "unrelated_niches": ["type 1 diabetes","gestational diabetes","diabetic neuropathy","diabetic retinopathy"],
+      "format_mismatches": ["juice","drink","liquid","tablet","capsule","injection"],
+      "competitor_brands": ["Horlicks Diabetes Plus","1mg Tata","Nestle Resource Diabetic","BGR-34","Patanjali Divya","Baidyanath"],
+      "price_sensitive_monitor": {
+        "keywords": ["free","cheap","discount","coupon"],
+        "note": "High click volume but low conversion — suppress unless running seasonal discount campaign"
+      }
+    }
+  },
+  "eeat_trust_signals": {
+    "required_on_product_page": [
+      "US FDA-Registered Facility badge",
+      "GMP Certified badge",
+      "Lab tested / Third-party verified",
+      "FSSAI compliant",
+      "Standardised botanical extracts (not raw herbs)",
+      "Clinically relevant dosages stated",
+      "No added sugar / Soy-free / Gluten-free / Non-GMO",
+      "AggregateRating schema (target 4.5+ stars, 50+ reviews)"
+    ],
+    "content_authority_signals": [
+      "PubMed citation links (Gymnema, Chromium, Jamun RCT studies)",
+      "Ingredient mechanism explanations (not just benefit claims)",
+      "Transparent extract percentages (e.g. 'Gymnema ≥25% gymnemic acids')",
+      "Dosage timing rationale (why 30 mins before meals)",
+      "Author bio on blog posts (qualified health professional preferred)"
+    ],
+    "missing_to_acquire": [
+      "NSF International certification (Patanjali lacks — differentiation opportunity)",
+      "IMRB certified claims",
+      "Endocrinologist partnership / Doctor recommended statement",
+      "Small clinical study (n=50-100) published in peer-reviewed journal"
+    ]
+  },
+  "ad_copy_compliance": {
+    "approved_headline_examples": [
+      "Diabevita Sugar Control Powder | Herbal Support for Healthy Blood Sugar",
+      "Gymnema + Karela + Jamun Blend | Morning & Evening Dosing",
+      "US FDA-Registered | Standardised Ayurvedic Formula | Lemon Flavour",
+      "5 Natural Ways to Support Healthy Blood Sugar | Ayurvedic Guide"
+    ],
+    "prohibited_headline_patterns": [
+      "Cure your diabetes",
+      "Lower blood sugar fast",
+      "Reverse insulin resistance",
+      "Stop taking medication",
+      "Proven to treat"
+    ],
+    "approved_description_examples": [
+      "Nutraceutical extract powder with 7+ Ayurvedic herbs. 250g. Better absorption with inulin base. No added sugar, soy-free, gluten-free.",
+      "1 scoop morning + evening, 30 mins before meals. Complements diet & exercise. Consult healthcare provider if pregnant or on medication."
+    ]
+  },
+  "positioning_guardrails": {
+    "ecowell_is_not": [
+      "An ayurvedic medicine brand",
+      "A herbal remedy or rasayana brand",
+      "A spiritual or mystical wellness brand",
+      "A gym/sports performance brand"
+    ],
+    "ecowell_is": [
+      "A modern nutraceutical brand built on standardised botanical extracts",
+      "Science-first, transparent, educational",
+      "Positioned between traditional ayurvedic brands and gym supplement brands"
+    ],
+    "diabevita_specific_guardrails": [
+      "Powder format only — never position as tablet/capsule equivalent",
+      "Complementary to medication — never as replacement",
+      "Type 2 diabetes + prediabetes focus — not Type 1 or gestational",
+      "Do NOT compete on price with Patanjali — compete on quality and formulation science"
+    ]
+  }
+}

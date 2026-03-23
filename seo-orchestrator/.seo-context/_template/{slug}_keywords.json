@@ -1,0 +1,143 @@
+{
+  "_meta": {
+    "product": "<Product Display Name>",
+    "product_slug": "<slug>",
+    "product_url": "<https://yourdomain.com/products/product-handle>",
+    "agents": ["SERPAgent", "OpportunityDetector", "FunnelAgent"],
+    "source_date": "<YYYY-MM-DD>",
+    "market": "<India / US / UK / Global>"
+  },
+
+  "tier1": [
+    {
+      "rank": 1,
+      "keyword": "<primary keyword — highest volume, commercial intent>",
+      "vol_india": 0,
+      "vol_global": 0,
+      "trend_12m": "<+XX%>",
+      "cpc_inr": 0,
+      "kd": 0.0,
+      "intent": "commercial",
+      "match": "phrase",
+      "action": "<Landing page / Google Ads primary — describe intended use>"
+    },
+    {
+      "rank": 2,
+      "keyword": "<second primary keyword>",
+      "vol_india": 0,
+      "vol_global": 0,
+      "trend_12m": "<+XX%>",
+      "cpc_inr": 0,
+      "kd": 0.0,
+      "intent": "commercial",
+      "match": "phrase",
+      "action": "<Core product keyword — secondary ad group>"
+    }
+  ],
+
+  "tier2": [
+    {
+      "rank": 11,
+      "keyword": "<mid-tier keyword>",
+      "vol_india": 0,
+      "trend_12m": "<+XX%>",
+      "cpc_inr": 0,
+      "kd": 0.0,
+      "intent": "commercial"
+    },
+    {
+      "rank": 12,
+      "keyword": "<ingredient or variant keyword>",
+      "vol_india": 0,
+      "trend_12m": "<+XX%>",
+      "cpc_inr": 0,
+      "kd": 0.0,
+      "intent": "mixed"
+    }
+  ],
+
+  "tier3_summary": {
+    "rank_range": "<e.g. 41-75>",
+    "vol_range_india": "<e.g. 500-1800>",
+    "cpc_range_inr": "<e.g. 12-22>",
+    "kd_range": "<e.g. 0.35-0.60>",
+    "intent_mix": "<e.g. 50% informational>",
+    "content_type": "<Long-form blog / FAQ / educational>",
+    "examples": [
+      "<long-tail keyword 1>",
+      "<long-tail keyword 2>",
+      "<long-tail keyword 3>"
+    ]
+  },
+
+  "long_tail_clusters": {
+    "pain_point_informational": {
+      "aggregate_vol_india": 0,
+      "examples": [
+        {"kw": "<how to ... naturally>", "vol": 0},
+        {"kw": "<best natural remedy for ...>", "vol": 0},
+        {"kw": "<does ... help with ...>", "vol": 0}
+      ]
+    },
+    "product_commercial": {
+      "examples": [
+        {"kw": "<product type + use case>", "vol": 0},
+        {"kw": "<product reviews>", "vol": 0},
+        {"kw": "<best product India>", "vol": 0}
+      ]
+    },
+    "co_benefit": {
+      "examples": [
+        {"kw": "<primary benefit + secondary benefit>", "vol": 0},
+        {"kw": "<category + related health goal>", "vol": 0}
+      ]
+    }
+  },
+
+  "intent_channel_map": [
+    {
+      "intent": "commercial_highest",
+      "example_kw": "<top commercial keyword>",
+      "channel": "PAID_PRIORITY",
+      "budget_pct": 40,
+      "content_type": "product_landing_page",
+      "roas_est": "<X.X-X.X>x",
+      "roi_days": "<15-30>"
+    },
+    {
+      "intent": "commercial_high",
+      "example_kw": "<secondary commercial keyword>",
+      "channel": "PAID_PRIMARY",
+      "budget_pct": 25,
+      "content_type": "product_review_page",
+      "roas_est": "<X.X-X.X>x",
+      "roi_days": "<20-35>"
+    },
+    {
+      "intent": "informational_commercial_mix",
+      "example_kw": "<how to ... naturally>",
+      "channel": "ORGANIC_PRIORITY",
+      "budget_pct": 10,
+      "content_type": "faq_blog",
+      "roas_est": "<X.X-X.X>x",
+      "roi_days": "<45-90>"
+    },
+    {
+      "intent": "informational",
+      "example_kw": "<do herbs help with ...>",
+      "channel": "ORGANIC_ONLY",
+      "budget_pct": 5,
+      "content_type": "educational_blog",
+      "roi_days": "<60-120>"
+    },
+    {
+      "intent": "navigational",
+      "example_kw": "<brand name reviews>",
+      "channel": "PAID_RETARGETING",
+      "budget_pct": 5,
+      "content_type": "brand_review_page",
+      "roas_est": "<X.X-X.X>x",
+      "roi_days": "<5-15>"
+    }
+  ]
+}

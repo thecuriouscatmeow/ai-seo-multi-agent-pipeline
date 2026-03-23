@@ -1,0 +1,36 @@
+# Environment & secrets
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Node
+node_modules/
+.npm/
+
+# Runtime data (project-specific, not for public repo)
+.seo-memory/
+seo-orchestrator/.seo-memory/
+seo-orchestrator/seo-orchestrator/
+
+# Reports (contain client/competitor data)
+reports/
+seo-orchestrator/reports/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

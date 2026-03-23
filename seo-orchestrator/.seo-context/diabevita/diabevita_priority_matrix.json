@@ -1,0 +1,58 @@
+{
+  "_meta": {
+    "product": "Diabevita",
+    "product_slug": "diabevita",
+    "agents": ["SynthesisAgent", "OpportunityDetector"],
+    "purpose": "Keyword priority scores + budget allocation for synthesis and opportunity ranking",
+    "score_formula": "0.45×SV_norm + 0.20×Trend_norm + 0.15×(1-KD_norm) + 0.10×CommercialIntent + 0.10×ProductRelevance"
+  },
+  "score_weights": {
+    "sv_weight": 0.45,
+    "trend_weight": 0.20,
+    "kd_inverse_weight": 0.15,
+    "commercial_intent_weight": 0.10,
+    "product_relevance_weight": 0.10,
+    "normalization": {
+      "sv_max": 12500,
+      "trend_cap": "+25%",
+      "commercial_intent_scale": {"commercial":1.0,"mixed":0.5,"informational":0.0},
+      "product_relevance_scale": {"direct_product":1.0,"ingredient_related":0.75,"category_related":0.5,"peripheral":0.25}
+    }
+  },
+  "top25": [
+    {"rank":1,"keyword":"blood sugar control powder","vol_india":12500,"trend":"+18%","kd":0.75,"commercial":1.0,"relevance":1.0,"score":0.94,"tier":"Tier1","action":"URGENT: Google Ads + Landing Page","budget_pct":40,"timeline_weeks":1},
+    {"rank":2,"keyword":"sugar control supplement","vol_india":9800,"trend":"+22%","kd":0.72,"commercial":1.0,"relevance":1.0,"score":0.92,"tier":"Tier1","action":"URGENT: Google Ads + Ad Copy","budget_pct":25,"timeline_weeks":1},
+    {"rank":3,"keyword":"diabetes supplement India","vol_india":8900,"trend":"+19%","kd":0.70,"commercial":1.0,"relevance":1.0,"score":0.91,"tier":"Tier1","action":"URGENT: Geo-Targeted Ads","budget_pct":20,"timeline_weeks":2},
+    {"rank":4,"keyword":"gymnema supplement","vol_india":8200,"trend":"+21%","kd":0.65,"commercial":1.0,"relevance":0.95,"score":0.88,"tier":"Tier1","action":"Ingredient Page + Ads","budget_pct":10,"timeline_weeks":2},
+    {"rank":5,"keyword":"karela jamun powder","vol_india":7400,"trend":"+17%","kd":0.62,"commercial":1.0,"relevance":0.95,"score":0.86,"tier":"Tier1","action":"Formula-Specific Campaign","budget_pct":8,"timeline_weeks":2},
+    {"rank":6,"keyword":"herbal diabetes medicine","vol_india":6800,"trend":"+15%","kd":0.68,"commercial":1.0,"relevance":0.90,"score":0.84,"tier":"Tier1","action":"Content + Ads","budget_pct":7,"timeline_weeks":3},
+    {"rank":7,"keyword":"glucose control powder","vol_india":6200,"trend":"+20%","kd":0.76,"commercial":1.0,"relevance":0.95,"score":0.84,"tier":"Tier1","action":"Landing Page + Ads","budget_pct":6,"timeline_weeks":3},
+    {"rank":8,"keyword":"natural blood sugar supplement","vol_india":5900,"trend":"+18%","kd":0.71,"commercial":1.0,"relevance":0.90,"score":0.83,"tier":"Tier1","action":"Ads + Blog Content","budget_pct":5,"timeline_weeks":4},
+    {"rank":9,"keyword":"best diabetes powder","vol_india":5400,"trend":"+22%","kd":0.78,"commercial":1.0,"relevance":0.95,"score":0.83,"tier":"Tier1","action":"Comparison Page + Ads","budget_pct":4,"timeline_weeks":4},
+    {"rank":10,"keyword":"sugar management supplement","vol_india":5100,"trend":"+19%","kd":0.67,"commercial":1.0,"relevance":0.90,"score":0.82,"tier":"Tier1","action":"Content + Retargeting Ads","budget_pct":3,"timeline_weeks":4},
+    {"rank":11,"keyword":"jamun supplement","vol_india":4800,"trend":"+16%","kd":0.58,"commercial":1.0,"relevance":0.85,"score":0.80,"tier":"Tier2","action":"Ingredient Page + Secondary Ads"},
+    {"rank":12,"keyword":"karela supplement","vol_india":4600,"trend":"+14%","kd":0.52,"commercial":1.0,"relevance":0.85,"score":0.78,"tier":"Tier2","action":"Ingredient Page + Secondary Ads"},
+    {"rank":13,"keyword":"gymnema sylvestre supplement","vol_india":4300,"trend":"+12%","kd":0.60,"commercial":1.0,"relevance":0.80,"score":0.76,"tier":"Tier2","action":"Ingredient Educational Content"},
+    {"rank":14,"keyword":"diabetic supplement powder","vol_india":4100,"trend":"+18%","kd":0.69,"commercial":1.0,"relevance":0.90,"score":0.79,"tier":"Tier2","action":"Disease-Specific Landing Page"},
+    {"rank":15,"keyword":"chromium picolinate supplement","vol_india":3900,"trend":"+25%","kd":0.82,"commercial":1.0,"relevance":0.75,"score":0.78,"tier":"Tier2","action":"Niche Ads (High CPC ₹31)"},
+    {"rank":16,"keyword":"herbal blood sugar control","vol_india":3800,"trend":"+20%","kd":0.74,"commercial":1.0,"relevance":0.85,"score":0.80,"tier":"Tier2","action":"Holistic Health Blog + Ads"},
+    {"rank":17,"keyword":"ayurvedic diabetes supplement","vol_india":3600,"trend":"+17%","kd":0.71,"commercial":1.0,"relevance":0.95,"score":0.80,"tier":"Tier2","action":"Cultural Positioning Content"},
+    {"rank":18,"keyword":"diabetes management powder","vol_india":3500,"trend":"+15%","kd":0.63,"commercial":1.0,"relevance":0.90,"score":0.78,"tier":"Tier2","action":"Lifestyle Messaging Content"},
+    {"rank":19,"keyword":"morning blood sugar control","vol_india":3300,"trend":"+23%","kd":0.79,"commercial":1.0,"relevance":0.85,"score":0.80,"tier":"Tier2","action":"Use-Case Specific Page + Ads"},
+    {"rank":20,"keyword":"pre-meal sugar control","vol_india":3200,"trend":"+21%","kd":0.75,"commercial":1.0,"relevance":0.90,"score":0.81,"tier":"Tier2","action":"Dosage Instructions + Ads"},
+    {"rank":21,"keyword":"glucose metabolism support","vol_india":3100,"trend":"+19%","kd":0.61,"commercial":0.5,"relevance":0.95,"score":0.74,"tier":"Tier2","action":"Educational Content"},
+    {"rank":22,"keyword":"insulin sensitivity supplement","vol_india":3000,"trend":"+18%","kd":0.59,"commercial":0.5,"relevance":0.85,"score":0.72,"tier":"Tier2","action":"Health Benefits Blog"},
+    {"rank":23,"keyword":"herbal extract powder","vol_india":2900,"trend":"+20%","kd":0.68,"commercial":0.5,"relevance":0.80,"score":0.72,"tier":"Tier2","action":"Formulation Authority Blog"},
+    {"rank":24,"keyword":"guduchi supplement","vol_india":2800,"trend":"+16%","kd":0.54,"commercial":0.5,"relevance":0.80,"score":0.69,"tier":"Tier3","action":"Ingredient Educational Content"},
+    {"rank":25,"keyword":"nutraceutical powder diabetes","vol_india":2700,"trend":"+24%","kd":0.85,"commercial":0.5,"relevance":0.90,"score":0.76,"tier":"Tier2","action":"Category Blog + Ads"}
+  ],
+  "budget_summary": {
+    "total_recommended_monthly_inr": {"min":40000,"max":60000},
+    "target_cpa_inr": {"min":220,"max":280},
+    "expected_monthly_clicks": {"min":1200,"max":1800},
+    "expected_monthly_conversions": {"min":45,"max":75},
+    "paid_focus_weeks": "1-4",
+    "organic_focus_months": "1-6",
+    "ai_search_seeding": "ongoing"
+  }
+}

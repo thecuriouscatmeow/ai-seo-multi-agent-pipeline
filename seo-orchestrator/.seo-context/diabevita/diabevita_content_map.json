@@ -1,0 +1,147 @@
+{
+  "_meta": {
+    "product": "Diabevita",
+    "product_slug": "diabevita",
+    "agents": ["FunnelAgent", "ProgrammaticGenerator"],
+    "purpose": "Page structure, H1/H2 map, TOFU/MOFU/BOFU classification, schema types, internal linking"
+  },
+  "product_page": {
+    "funnel_stage": "BOFU",
+    "url": "https://www.ecowellonline.com/products/anti-diabetic-powder-diabevita-sugar-control",
+    "target_keywords": ["blood sugar control powder","sugar control supplement","diabetes supplement India"],
+    "word_count_target": "2000-2400",
+    "meta_title": "Diabevita Sugar Control Powder | Herbal Diabetes Support India",
+    "meta_title_chars": 60,
+    "meta_description": "Herbal glucose management powder with Gymnema, Karela, Jamun & Chromium. Lemon flavor, 250g. No sugar, soy-free. US FDA-registered. Buy online now.",
+    "meta_description_chars": 155,
+    "h1": "Diabevita Sugar Control Powder — Herbal Glucose Balance & Diabetic Care Support",
+    "h2_structure": [
+      {"h2":"What is Diabevita? Your Herbal Glucose Balance Solution","content":"60-word overview: key actives, USP, nutraceutical (not medicine)","schema":"Product schema JSON-LD"},
+      {"h2":"Key Ingredients & Their Benefits","h3s":["Gymnema Sylvestre","Karela (Bitter Gourd)","Jamun","Guduchi","Chromium Picolinate","Vitamin D2","Inulin Prebiotic Base"],"content":"80-120 words per ingredient; link to ingredient pages","schema":"Aggregate ingredient markup"},
+      {"h2":"How Diabevita Works: The Science Behind the Blend","content":"Absorption benefits, mechanism overview, dosage timing, standardised extract advantage","schema":"HowTo schema (optional)"},
+      {"h2":"Dosage & Usage Instructions","content":"1 scoop morning + evening, 30 mins before meals, plain water, empty stomach. Min 3-5 weeks."},
+      {"h2":"Benefits You Can Expect","content":"Supports healthy blood sugar | Improved absorption | Daily glucose balance | Insulin sensitivity support | Digestive health co-benefit. COMPLIANCE: Every statement uses 'supports' or 'may help support'. NEVER: regulates/controls/lowers/prevents/treats/cures."},
+      {"h2":"Why Choose Diabevita?","content":"US FDA-Registered Facility | Nutraceutical (Not Medicine) | Non-GMO | Gluten-Free | Soy-Free | No Preservatives | Standardised Extracts | Inulin Base Absorption","schema":"BreadcrumbList"},
+      {"h2":"Is Diabevita Safe? FAQ & Safety Information","content":"Mandatory: 'Consult healthcare professionals if pregnant, lactating, or on medication'. 'Keep away from children'. Link to FAQ page."},
+      {"h2":"Customer Reviews & Testimonials","content":"5-8 verified reviews with photo. Target 4.5+ star, 50+ reviews.","schema":"AggregateRating + Review"},
+      {"h2":"Common Questions About Herbal Diabetes Supplements","content":"4-6 FAQ accordion items linking to blog posts","schema":"FAQPage schema JSON-LD"}
+    ],
+    "schema_jsonld": {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "Diabevita Sugar Control Powder",
+      "image": "https://www.ecowellonline.com/images/diabevita-main.jpg",
+      "description": "Herbal glucose management powder with Gymnema, Karela, Jamun, Guduchi, Chromium Picolinate, Vitamin D2, and Inulin base.",
+      "brand": {"@type":"Brand","name":"Ecowell"},
+      "manufacturer": {"@type":"Organization","name":"Ecowell","url":"https://www.ecowellonline.com"},
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.ecowellonline.com/products/anti-diabetic-powder-diabevita-sugar-control",
+        "priceCurrency": "INR",
+        "price": "1499",
+        "availability": "https://schema.org/InStock"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.5",
+        "ratingCount": "120",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    }
+  },
+  "ingredient_pages": {
+    "funnel_stage": "TOFU → MOFU",
+    "pages": [
+      {
+        "ingredient": "Gymnema Sylvestre / Gudmar",
+        "url_pattern": "/blogs/ingredients/gymnema-sylvestre",
+        "target_keywords": ["gymnema supplement","gymnema sylvestre benefits","gudmar for diabetes","gymnema for blood sugar"],
+        "h1": "Gymnema Sylvestre (Gudmar) — The Sugar Destroyer Herb for Blood Glucose Balance",
+        "word_count": "1500-1800",
+        "h2s": ["What is Gymnema Sylvestre?","How Gymnema Works: The Science","Gymnema & Insulin Sensitivity","Traditional Ayurvedic Use (100+ years)","Gymnema in Diabevita (How we use it)","FAQ: Gymnema Side Effects & Interactions"],
+        "schema": "Article + FAQPage",
+        "internal_links": ["product_page","karela_page","jamun_page"],
+        "external_links": "1-2 PubMed citations"
+      },
+      {"ingredient":"Karela (Bitter Gourd)","url_pattern":"/blogs/ingredients/karela-bitter-gourd","target_keywords":["karela supplement","bitter gourd diabetes","karela jamun benefits"],"word_count":"1500-1800","schema":"Article + FAQPage"},
+      {"ingredient":"Jamun (Indian Blackberry)","url_pattern":"/blogs/ingredients/jamun","target_keywords":["jamun supplement","jamun for diabetes","jamun seed powder"],"word_count":"1500-1800","schema":"Article + FAQPage"},
+      {"ingredient":"Guduchi (Giloy)","url_pattern":"/blogs/ingredients/guduchi-giloy","target_keywords":["guduchi supplement","giloy diabetes","tinospora cordifolia"],"word_count":"1200-1500","schema":"Article"},
+      {"ingredient":"Chromium Picolinate","url_pattern":"/blogs/ingredients/chromium-picolinate","target_keywords":["chromium picolinate diabetes","chromium for blood sugar","chromium picolinate supplement"],"word_count":"1400-1600","schema":"Article + FAQPage"},
+      {"ingredient":"Vitamin D2","url_pattern":"/blogs/ingredients/vitamin-d2-diabetes","target_keywords":["vitamin D2 diabetes","vitamin D blood sugar","vitamin D insulin sensitivity"],"word_count":"1200-1400","schema":"Article"},
+      {"ingredient":"Inulin Prebiotic Base","url_pattern":"/blogs/ingredients/inulin-prebiotic-blood-sugar","target_keywords":["inulin diabetes","prebiotic blood sugar","inulin health benefits"],"word_count":"1200-1400","schema":"Article"}
+    ]
+  },
+  "blog_posts": {
+    "funnel_stage": "TOFU",
+    "posts": [
+      {
+        "priority": 1,
+        "title": "How to Lower Morning Blood Sugar Naturally Without Medication",
+        "target_keywords": ["morning blood sugar control","fasting glucose natural","overnight blood sugar"],
+        "h1": "7 Natural Ways to Lower Morning Blood Sugar Fasting Glucose | Ayurvedic Guide",
+        "word_count": 2000,
+        "angle": "Non-promotional first 80% (lifestyle, herbs generally); Diabevita mention in final 20% as complementary solution",
+        "schema": "Article + HowTo"
+      },
+      {
+        "priority": 2,
+        "title": "Best Herbal Supplements for Diabetes: Complete Guide 2025",
+        "target_keywords": ["best herbal diabetes supplement","herbal diabetes powder review","top diabetes supplements"],
+        "word_count": 2500,
+        "angle": "Comparison of leading herbs + traditional vs modern formulations; position Diabevita in 'Modern Standardised Extract' category"
+      },
+      {
+        "priority": 3,
+        "title": "Gymnema Sylvestre vs Metformin: Can Natural Herbs Replace Medication?",
+        "target_keywords": ["gymnema vs metformin","alternative to diabetes medicine"],
+        "word_count": 1800,
+        "compliance_critical": "Frame ONLY as 'Complement NOT Replacement'. Include: 'Always continue prescribed medications while exploring complementary herbs.'"
+      },
+      {
+        "priority": 4,
+        "title": "Karela Jamun Powder for Diabetes: Scientific Evidence & Traditional Use",
+        "target_keywords": ["karela jamun powder","karela jamun benefits","jamun for blood sugar"],
+        "word_count": 1600,
+        "angle": "Traditional Ayurvedic wisdom + modern research citations"
+      },
+      {
+        "priority": 5,
+        "title": "Blood Sugar Spike Prevention: Pre-Meal Routine with Herbal Supplements",
+        "target_keywords": ["post-meal blood sugar prevention","blood sugar spike prevention herbs"],
+        "word_count": 1400,
+        "angle": "Timing + supplement + diet + exercise angle; dosage instructions"
+      },
+      {
+        "priority": 6,
+        "title": "Is Chromium Picolinate Effective for Blood Sugar? The Science Explained",
+        "target_keywords": ["chromium picolinate diabetes","chromium for blood sugar"],
+        "word_count": 1500,
+        "angle": "Research-backed; Chromium's role in Diabevita"
+      }
+    ]
+  },
+  "faq_page": {
+    "funnel_stage": "MOFU",
+    "url": "https://www.ecowellonline.com/pages/diabevita-faq",
+    "h1": "Diabevita FAQ — Answers to Your Blood Sugar Questions",
+    "schema": "FAQPage",
+    "question_count": 15,
+    "schema_jsonld_stub": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": "[ See diabevita_faq_prompts.json for full Q&A pairs ]"
+    }
+  },
+  "internal_linking_map": {
+    "product_page": {"links_to": ["ingredient_pages","blog_posts","faq_page"]},
+    "ingredient_pages": {"links_to": ["product_page","related_ingredient_pages","blog_posts"]},
+    "blog_posts": {"links_to": ["product_page","ingredient_pages","faq_page"]},
+    "faq_page": {"links_to": ["product_page","blog_posts"]}
+  },
+  "funnel_map": {
+    "TOFU": {"pages": ["blog_posts","ingredient_pages"],"intent":"informational","keywords_tier":"Tier3 + long-tail"},
+    "MOFU": {"pages": ["faq_page","comparison_content"],"intent":"mixed","keywords_tier":"Tier2"},
+    "BOFU": {"pages": ["product_page"],"intent":"commercial","keywords_tier":"Tier1"}
+  }
+}

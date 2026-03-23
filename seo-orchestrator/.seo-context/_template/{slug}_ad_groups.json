@@ -1,0 +1,170 @@
+{
+  "_meta": {
+    "product": "<Product Display Name>",
+    "product_slug": "<slug>",
+    "agents": ["ProgrammaticGenerator"],
+    "purpose": "Google Ads campaign structure, ad group keywords, bid strategy, and negative keyword master list",
+    "product_url": "<https://yourdomain.com/products/product-handle>",
+    "currency": "INR",
+    "total_monthly_budget_inr": {"min": 0, "max": 0}
+  },
+
+  "campaigns": [
+    {
+      "id": "C1",
+      "name": "PRODUCT BENEFIT FOCUS",
+      "budget_pct": 50,
+      "target_cpa_inr": {"min": 0, "max": 0},
+      "objective": "Direct product conversions — highest commercial intent keywords",
+      "ad_groups": [
+        {
+          "id": "C1.AG1",
+          "name": "<Primary keyword phrase e.g. 'Blood Sugar Control Powder'>",
+          "exact_match": ["<[exact match keyword]>"],
+          "phrase_match": ["<\"phrase match keyword\">", "<\"variant phrase\">"],
+          "bid_strategy": {"target_cpa_inr": 0, "max_cpc_inr": 0},
+          "headlines": [
+            "<Product Name | Safe benefit phrasing>",
+            "<Key ingredients | Dosage angle>",
+            "<Certification | Formulation claim>"
+          ],
+          "descriptions": [
+            "<Format + ingredients + size + clean label claims — max 90 chars>",
+            "<Dosage timing + complementary positioning + safety note — max 90 chars>"
+          ],
+          "landing_page": "<https://yourdomain.com/products/product-handle>",
+          "estimated_monthly_clicks": {"min": 0, "max": 0},
+          "estimated_monthly_cost_inr": {"min": 0, "max": 0},
+          "expected_conversions": {"min": 0, "max": 0},
+          "expected_ctr_pct": "<X-XX>"
+        },
+        {
+          "id": "C1.AG2",
+          "name": "<Second ad group — broader category keyword>",
+          "exact_match": ["<[exact match keyword]>"],
+          "phrase_match": ["<\"phrase match\">", "<\"variant\">"],
+          "negatives_extra": ["<-type 1>", "<-injection>", "<-medicine>"],
+          "bid_strategy": {"target_cpa_inr": 0, "max_cpc_inr": 0},
+          "landing_page": "<https://yourdomain.com/products/product-handle>",
+          "estimated_monthly_clicks": {"min": 0, "max": 0},
+          "expected_conversions": {"min": 0, "max": 0}
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "name": "INGREDIENT-SPECIFIC TARGETING",
+      "budget_pct": 25,
+      "target_cpa_inr": {"min": 0, "max": 0},
+      "objective": "Niche high-intent ingredient searchers — ingredient authority + brand recall",
+      "ad_groups": [
+        {
+          "id": "C2.AG1",
+          "name": "<Primary ingredient name>",
+          "keywords": [
+            "<ingredient supplement>",
+            "<ingredient + benefit>",
+            "<local name powder>"
+          ],
+          "bid_strategy": {"target_cpa_inr": 0, "max_cpc_inr": 0},
+          "ad_angle": "<Standardisation claim | Key benefit angle>",
+          "landing_page_note": "<Ingredient page /blogs/ingredients/ingredient-slug>",
+          "expected_monthly_conversions": {"min": 0, "max": 0}
+        },
+        {
+          "id": "C2.AG2",
+          "name": "<Second ingredient or combo>",
+          "keywords": ["<ingredient combo>", "<ingredient supplement>"],
+          "bid_strategy": {"target_cpa_inr": 0, "max_cpc_inr": 0},
+          "ad_angle": "<Traditional + modern angle>",
+          "expected_monthly_conversions": {"min": 0, "max": 0}
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "name": "EDUCATIONAL / AWARENESS",
+      "budget_pct": 20,
+      "target_cpa_inr": {"min": 0, "max": 0},
+      "objective": "Drive quality traffic to FAQ/blog; build brand authority; TOFU audience capture",
+      "ad_groups": [
+        {
+          "id": "C3.AG1",
+          "name": "<How to / educational keyword cluster>",
+          "broad_match": ["<how to [benefit] naturally>"],
+          "phrase_match": ["<\"natural ways to [benefit]\">"],
+          "negatives_extra": ["<-medication>", "<-medicine>", "<-pharmacy>"],
+          "bid_strategy": {"strategy": "Maximize Clicks", "max_cpc_inr": 0},
+          "headlines": ["<Educational angle headline>"],
+          "landing_page_note": "<Blog/FAQ page /blogs/topic-slug>",
+          "expected_monthly_clicks": {"min": 0, "max": 0},
+          "expected_conversions": {"min": 0, "max": 0},
+          "conversion_rate_pct": "<X-X (to product interest)>"
+        }
+      ]
+    }
+  ],
+
+  "ad_group_keyword_sets": {
+    "label": "Copy-paste ready keyword sets for Google Ads",
+    "AG1_core_product_highest_intent": [
+      "+<primary> +<keyword> +<phrase>",
+      "+<secondary> +<keyword>",
+      "\"<exact match phrase>\""
+    ],
+    "AG2_ingredient_focus": [
+      "+<ingredient> +<supplement>",
+      "+<local name> +<benefit>",
+      "\"<ingredient phrase match>\""
+    ],
+    "AG3_benefit_use_case": [
+      "+<use case> +<keyword>",
+      "+<timing> +<benefit>",
+      "\"<use case phrase>\""
+    ],
+    "AG4_educational_long_tail": [
+      "+how +to +<action> +naturally",
+      "+<best> +<category> +<country>",
+      "\"<informational phrase>\""
+    ],
+    "AG5_comparative_competitive": [
+      "+best +herbal +<category> +supplement",
+      "+<category> +supplement +reviews",
+      "\"is <category> supplement effective\""
+    ]
+  },
+
+  "negative_keywords_master_list": {
+    "trademark_brand_conflicts": [
+      "<competitor drug brand>",
+      "<generic drug name>",
+      "<OTC medication brand>"
+    ],
+    "medical_procedure_terms": [
+      "<surgery>",
+      "<medical device>",
+      "<clinical procedure>"
+    ],
+    "dangerous_claims": [
+      "cure", "treat", "prevent", "reverse",
+      "medication replacement", "stop taking medicine",
+      "replacement for <drug>"
+    ],
+    "unrelated_niches": [
+      "<condition variant you do NOT target>",
+      "<complication you do NOT target>"
+    ],
+    "format_mismatches": [
+      "<formats you don't sell>"
+    ],
+    "competitor_brands": [
+      "<Competitor Brand 1>",
+      "<Competitor Brand 2>"
+    ],
+    "price_sensitive_monitor": {
+      "keywords": ["free", "cheap", "discount", "coupon"],
+      "recommendation": "<Suppress unless running seasonal discount campaign>"
+    },
+    "diy_content": ["recipe", "homemade", "DIY", "how to make"]
+  }
+}

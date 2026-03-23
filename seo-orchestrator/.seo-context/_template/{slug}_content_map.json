@@ -1,0 +1,194 @@
+{
+  "_meta": {
+    "product": "<Product Display Name>",
+    "product_slug": "<slug>",
+    "agents": ["FunnelAgent", "ProgrammaticGenerator"],
+    "purpose": "Page structure, H1/H2 map, TOFU/MOFU/BOFU classification, schema types, internal linking"
+  },
+
+  "product_page": {
+    "funnel_stage": "BOFU",
+    "url": "<https://yourdomain.com/products/product-handle>",
+    "target_keywords": ["<tier1 keyword 1>", "<tier1 keyword 2>", "<tier1 keyword 3>"],
+    "word_count_target": "<2000-2400>",
+    "meta_title": "<Product Name | Benefit | Brand — max 60 chars>",
+    "meta_title_chars": 60,
+    "meta_description": "<Key ingredients, format, size, USP differentiator, CTA — max 155 chars>",
+    "meta_description_chars": 155,
+    "h1": "<Product Name — Primary Benefit Statement>",
+    "h2_structure": [
+      {
+        "h2": "<What is [Product]? — overview H2>",
+        "content": "<60-word overview: key actives, USP, product category (not medicine)>",
+        "schema": "Product schema JSON-LD"
+      },
+      {
+        "h2": "Key Ingredients & Their Benefits",
+        "h3s": ["<Ingredient 1>", "<Ingredient 2>", "<Ingredient 3>"],
+        "content": "<80-120 words per ingredient; link to ingredient pages>",
+        "schema": "Aggregate ingredient markup"
+      },
+      {
+        "h2": "How [Product] Works",
+        "content": "<Absorption benefits, mechanism overview, dosage timing, extract advantage>",
+        "schema": "HowTo schema (optional)"
+      },
+      {
+        "h2": "Dosage & Usage Instructions",
+        "content": "<Exact dosage: amount, timing, method. Minimum usage duration.>"
+      },
+      {
+        "h2": "Benefits You Can Expect",
+        "content": "<Benefit statements using ONLY compliance-approved language from compliance.json>"
+      },
+      {
+        "h2": "Why Choose [Product]?",
+        "content": "<Trust badges: certifications, clean label claims, format advantage, sourcing>",
+        "schema": "BreadcrumbList"
+      },
+      {
+        "h2": "Is [Product] Safe? FAQ & Safety Information",
+        "content": "<Mandatory safety statement. Consult healthcare professional. Link to FAQ page.>"
+      },
+      {
+        "h2": "Customer Reviews & Testimonials",
+        "content": "<X verified reviews with photo. Target 4.5+ stars, XX+ reviews.>",
+        "schema": "AggregateRating + Review"
+      },
+      {
+        "h2": "Common Questions About [Category]",
+        "content": "<4-6 FAQ accordion items linking to blog posts>",
+        "schema": "FAQPage schema JSON-LD"
+      }
+    ],
+    "schema_jsonld": {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "<Product Name>",
+      "image": "<https://yourdomain.com/images/product-main.jpg>",
+      "description": "<Product description — key ingredients and benefit>",
+      "brand": {"@type": "Brand", "name": "<Brand Name>"},
+      "manufacturer": {
+        "@type": "Organization",
+        "name": "<Brand Name>",
+        "url": "<https://yourdomain.com>"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "<https://yourdomain.com/products/product-handle>",
+        "priceCurrency": "INR",
+        "price": "<price as string>",
+        "availability": "https://schema.org/InStock"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.5",
+        "ratingCount": "<number of reviews>",
+        "bestRating": "5",
+        "worstRating": "1"
+      }
+    }
+  },
+
+  "ingredient_pages": {
+    "funnel_stage": "TOFU → MOFU",
+    "pages": [
+      {
+        "ingredient": "<Ingredient Name / Local Name>",
+        "url_pattern": "/blogs/ingredients/<ingredient-slug>",
+        "target_keywords": [
+          "<ingredient supplement>",
+          "<ingredient benefits>",
+          "<ingredient for condition>"
+        ],
+        "h1": "<Ingredient Name — Benefit Tagline>",
+        "word_count": "<1500-1800>",
+        "h2s": [
+          "What is <Ingredient>?",
+          "How <Ingredient> Works: The Science",
+          "<Ingredient> & <Primary Benefit>",
+          "Traditional Use",
+          "<Ingredient> in [Product] (How we use it)",
+          "FAQ: <Ingredient> Side Effects & Interactions"
+        ],
+        "schema": "Article + FAQPage",
+        "internal_links": ["product_page", "<related_ingredient_page>"],
+        "external_links": "<1-2 PubMed citations>"
+      }
+    ]
+  },
+
+  "blog_posts": {
+    "funnel_stage": "TOFU",
+    "posts": [
+      {
+        "priority": 1,
+        "title": "<How to [Solve Problem] Naturally Without Medication>",
+        "target_keywords": ["<primary informational keyword>", "<long-tail variant>"],
+        "h1": "<X Natural Ways to [Solve Problem] | Educational Guide>",
+        "word_count": 2000,
+        "angle": "<Non-promotional first 80% (lifestyle, herbs generally); [Product] mention in final 20%>",
+        "schema": "Article + HowTo"
+      },
+      {
+        "priority": 2,
+        "title": "<Best [Category] Supplements: Complete Guide>",
+        "target_keywords": ["<best + category keyword>", "<top + category keyword>"],
+        "word_count": 2500,
+        "angle": "<Comparison of approaches; position [Product] in premium/modern category>"
+      },
+      {
+        "priority": 3,
+        "title": "<Ingredient A vs Ingredient B: Can Natural Herbs Help?>",
+        "target_keywords": ["<ingredient vs keyword>", "<comparison keyword>"],
+        "word_count": 1800,
+        "compliance_critical": "<Frame as 'Complement NOT Replacement'. Include required disclaimers.>"
+      },
+      {
+        "priority": 4,
+        "title": "<Traditional Ingredient Combo: Scientific Evidence & Traditional Use>",
+        "target_keywords": ["<traditional combo keyword>", "<combo benefits keyword>"],
+        "word_count": 1600,
+        "angle": "Traditional wisdom + modern research citations"
+      }
+    ]
+  },
+
+  "faq_page": {
+    "funnel_stage": "MOFU",
+    "url": "<https://yourdomain.com/pages/product-faq>",
+    "h1": "<Product Name> FAQ — Answers to Your Questions",
+    "schema": "FAQPage",
+    "question_count": 15,
+    "schema_jsonld_stub": {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": "[ See {slug}_faq_prompts.json for full Q&A pairs ]"
+    }
+  },
+
+  "internal_linking_map": {
+    "product_page": {"links_to": ["ingredient_pages", "blog_posts", "faq_page"]},
+    "ingredient_pages": {"links_to": ["product_page", "related_ingredient_pages", "blog_posts"]},
+    "blog_posts": {"links_to": ["product_page", "ingredient_pages", "faq_page"]},
+    "faq_page": {"links_to": ["product_page", "blog_posts"]}
+  },
+
+  "funnel_map": {
+    "TOFU": {
+      "pages": ["blog_posts", "ingredient_pages"],
+      "intent": "informational",
+      "keywords_tier": "Tier3 + long-tail"
+    },
+    "MOFU": {
+      "pages": ["faq_page", "comparison_content"],
+      "intent": "mixed",
+      "keywords_tier": "Tier2"
+    },
+    "BOFU": {
+      "pages": ["product_page"],
+      "intent": "commercial",
+      "keywords_tier": "Tier1"
+    }
+  }
+}

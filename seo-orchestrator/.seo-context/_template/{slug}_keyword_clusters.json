@@ -1,0 +1,185 @@
+{
+  "_meta": {
+    "product": "<Product Display Name>",
+    "product_slug": "<slug>",
+    "agents": ["EntityAgent", "ProgrammaticGenerator"],
+    "purpose": "Semantic entity buckets for entity gap analysis and content generation"
+  },
+
+  "ingredient_focus": {
+    "primary_actives": {
+      "<ingredient_slug_1>": {
+        "entity_name": "<Ingredient Common Name>",
+        "local_name": "<Local / Traditional Name if applicable>",
+        "active_compound": "<Active compound name and standardisation if known>",
+        "mechanism": "<How it works — mechanism of action in plain language>",
+        "keywords": [
+          "<ingredient name supplement>",
+          "<ingredient name benefits>",
+          "<ingredient name for condition>",
+          "<local name powder>"
+        ],
+        "vol_india": 0,
+        "content_type": "educational_ingredient_page",
+        "tier": 1,
+        "pubmed_angle": "<RCT / study angle if available>"
+      },
+      "<ingredient_slug_2>": {
+        "entity_name": "<Ingredient Common Name>",
+        "local_name": "<Local Name>",
+        "active_compound": "<Active compound>",
+        "mechanism": "<Mechanism>",
+        "keywords": [
+          "<ingredient supplement>",
+          "<ingredient for condition>",
+          "<ingredient benefits>"
+        ],
+        "vol_india": 0,
+        "content_type": "educational_ingredient_page",
+        "tier": 2
+      }
+    },
+    "supporting_ingredients": {
+      "<supporting_ingredient_slug>": {
+        "entity_name": "<Ingredient Name>",
+        "mechanism": "<How it supports the primary actives or adds a co-benefit>",
+        "keywords": [
+          "<ingredient supplement>",
+          "<ingredient for condition>",
+          "<ingredient health benefits>"
+        ],
+        "vol_india": 0,
+        "content_type": "ingredient_educational",
+        "tier": 2
+      }
+    }
+  },
+
+  "benefit_messaging": {
+    "primary_benefits": {
+      "<primary_benefit_slug>": {
+        "safe_phrase": "<Approved phrasing e.g. 'supports healthy ...' — must match compliance.json>",
+        "avoid_phrases": ["<banned verb 1>", "<banned verb 2>"],
+        "keywords": [
+          "<benefit keyword 1>",
+          "<benefit keyword 2>",
+          "<benefit keyword 3>"
+        ],
+        "vol_aggregate": 0,
+        "page_placement": "<H1 / hero section / above fold>"
+      },
+      "<primary_benefit_slug_2>": {
+        "safe_phrase": "<Approved phrasing>",
+        "usp_angle": "<What makes your formulation uniquely effective here>",
+        "keywords": [
+          "<benefit keyword 1>",
+          "<benefit keyword 2>"
+        ],
+        "vol_aggregate": 0
+      }
+    },
+    "secondary_benefits": {
+      "<secondary_benefit_slug>": {
+        "keywords": ["<co-benefit keyword 1>", "<co-benefit keyword 2>"],
+        "vol_aggregate": 0
+      },
+      "<secondary_benefit_slug_2>": {
+        "keywords": ["<related benefit keyword>"],
+        "vol_aggregate": 0
+      }
+    }
+  },
+
+  "use_case_timing": {
+    "<timing_slug_1>": {
+      "persona_query": "<The question your target audience types e.g. 'Why is my X high in the morning?'>",
+      "mechanism": "<Why this timing matters — physiological rationale>",
+      "dosage_instruction": "<Exact dosage instruction e.g. '1 scoop 30 mins before breakfast on empty stomach'>",
+      "keywords": [
+        "<timing-specific keyword 1>",
+        "<timing-specific keyword 2>",
+        "<symptom or use case keyword>"
+      ],
+      "vol_india": 0,
+      "content_type": "<FAQ + dosage page / usage_instructions / blog>",
+      "ad_copy_angle": "<Short ad angle e.g. 'Take 30 mins before breakfast for X'>"
+    },
+    "<timing_slug_2>": {
+      "dosage_instruction": "<Dosage>",
+      "keywords": ["<pre/post timing keyword>", "<meal-related keyword>"],
+      "vol_india": 0,
+      "content_type": "<usage_instructions>"
+    }
+  },
+
+  "audience_segments": {
+    "<segment_slug_1>": {
+      "keywords": [
+        "<condition + audience descriptor>",
+        "<prevention + audience>",
+        "<management + age/profile>"
+      ],
+      "vol_india": 0,
+      "profile": "<Describe the person: age, health status, income, lifestyle>"
+    },
+    "<segment_slug_2>": {
+      "keywords": ["<segment-specific keyword>"],
+      "vol_india": 0,
+      "profile": "<Profile description>",
+      "compliance_note": "<Any compliance note specific to this audience e.g. 'always recommend doctor consult'>"
+    }
+  },
+
+  "trust_and_clean_label": {
+    "certifications": {
+      "keywords": [
+        "<certification name + product category>",
+        "<regulatory body + approved>",
+        "<lab tested + category>"
+      ],
+      "vol_india": 0,
+      "content_placement": "<Product page trust section / above CTA>"
+    },
+    "formulation_quality": {
+      "keywords": [
+        "<clinically formulated + category>",
+        "<research-backed + benefit>",
+        "<standardised extract keyword>"
+      ],
+      "vol_india": 0,
+      "content_placement": "<Product authority section>"
+    },
+    "clean_label": {
+      "keywords": [
+        "<non-GMO + category>",
+        "<gluten-free + category>",
+        "<no added sugar>",
+        "<soy-free + category>"
+      ],
+      "vol_india": 0,
+      "content_placement": "<Product features section / badges>"
+    }
+  },
+
+  "comparative_keywords": {
+    "safe_comparisons": {
+      "keywords": [
+        "<ingredient A vs ingredient B>",
+        "<herbal vs synthetic>",
+        "<format A vs format B>"
+      ],
+      "vol_india": 0,
+      "content_type": "Educational comparison post — no brand names"
+    },
+    "danger_zone": {
+      "keywords": [
+        "<vs prescription drug>",
+        "<alternative to medicine>",
+        "<natural replacement for drug>"
+      ],
+      "vol_india": 0,
+      "compliance_warning": "FLAG MEDICAL CLAIM RISK",
+      "safe_rephrasing": "<Complements prescribed medicines — NEVER 'alternative to' or 'replacement for'>"
+    }
+  }
+}

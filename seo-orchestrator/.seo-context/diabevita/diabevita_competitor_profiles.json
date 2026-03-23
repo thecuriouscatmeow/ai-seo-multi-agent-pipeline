@@ -1,0 +1,138 @@
+{
+  "_meta": {
+    "product": "Diabevita",
+    "product_slug": "diabevita",
+    "agents": ["SERPAgent", "CompetitorDiscoveryAgent"],
+    "purpose": "Competitor keyword tactics, positioning weaknesses, and differentiation strategy",
+    "note": "These are SEO/keyword intelligence profiles. For crawl targets see config.yaml product_competitors."
+  },
+  "competitors": [
+    {
+      "name": "Patanjali Divya Madhumeh Kusumakar Ras",
+      "brand": "Patanjali",
+      "organic_visibility_score": 8.2,
+      "paid_presence": "high",
+      "market_position": "budget_mass_market_leader",
+      "format": "tablet/powder",
+      "price_per_month_inr": "99-150",
+      "top_ranking_keywords": [
+        {"kw":"divya madhumeh kusumakar ras","vol":12400},
+        {"kw":"madhumeh kusumakar ras diabetes","vol":8900},
+        {"kw":"patanjali diabetes powder","vol":7200},
+        {"kw":"ayurvedic diabetes medicine Patanjali","vol":6800},
+        {"kw":"best diabetes tablet India","vol":5600},
+        {"kw":"herbal diabetes powder Patanjali","vol":4900},
+        {"kw":"divya madhumeh price","vol":4100},
+        {"kw":"diabetes medicine Ayurveda","vol":3800},
+        {"kw":"herbal remedy high blood sugar","vol":3200},
+        {"kw":"natural diabetes cure Ayurveda","vol":2900}
+      ],
+      "ad_headlines_observed": [
+        "Divya Madhumeh Kusumakar Ras | Ayurvedic Diabetes Cure | 100% Natural",
+        "Patanjali Diabetes Medicine | Proven Results | Low Price | Fast Shipping",
+        "Best Herbal Diabetes Powder | No Side Effects | Trusted by Millions"
+      ],
+      "conversion_tactics": ["affordability messaging (₹99-150/month)","celebrity/influencer (Baba Ramdev)","aggressive discounting 40-50%","WhatsApp direct ordering","5000+ Amazon/1mg reviews"],
+      "seo_strengths": ["40+ blog posts","strong internal linking","high social signals (YouTube 200K+ subs)","brand-broad keyword dominance"],
+      "weaknesses": ["traditional raw-herb formulation (not standardised extracts)","no absorption enhancement","mass-market = no premium positioning","no transparency on extract percentages"],
+      "diabevita_differentiation": [
+        "Emphasise 'standardised extract' vs Patanjali's traditional formulation — 'modern Ayurveda'",
+        "Highlight US FDA-registered facility (Patanjali lacks this credibility internationally)",
+        "Cost-per-dose angle: ₹50-80/serving vs Patanjali ₹3-5/serving but superior bioavailability",
+        "Blog: 'Why Premium Standardised Extracts Work Better' (indirect comparison without naming)"
+      ]
+    },
+    {
+      "name": "Himalaya Wellness Glucocare",
+      "brand": "Himalaya",
+      "organic_visibility_score": 7.8,
+      "paid_presence": "medium",
+      "market_position": "premium_clinical_positioning",
+      "format": "tablet/capsule (NOT powder — our format advantage)",
+      "price_per_month_inr": "120-200",
+      "top_ranking_keywords": [
+        {"kw":"glucocare Himalaya","vol":9500},
+        {"kw":"Himalaya herbal diabetes supplement","vol":7800},
+        {"kw":"glucocare tablets reviews","vol":6200},
+        {"kw":"best diabetes supplement brand India","vol":5400},
+        {"kw":"himalaya wellness diabetes","vol":4900},
+        {"kw":"natural blood sugar supplement","vol":4100}
+      ],
+      "ad_headlines_observed": [
+        "Himalaya Glucocare | Clinically Tested | 90+ Years Ayurvedic Expertise",
+        "Natural Diabetes Support | GMP Certified | Trusted Globally",
+        "Blood Sugar Management in 7 Days | Tested Results | No Side Effects"
+      ],
+      "landing_page_strengths": ["5+ clinical study citations","before-after testimonials with glucose readings","'Recommended by 10,000+ Doctors'","90-year heritage messaging"],
+      "seo_strengths": ["25+ clinical blog posts","ingredient sourcing transparency","YouTube 150K+ subs","detailed safety FAQ"],
+      "weaknesses": ["tablet/capsule format — lower absorption vs powder","less pre-meal timing emphasis","higher price point","fewer Amazon reviews than Patanjali"],
+      "diabevita_differentiation": [
+        "Powder format absorption advantage over tablets — faster GI transit, customisable dose",
+        "Partner with 1-2 endocrinologists for 'doctor recommended' (more authentic than Himalaya's 10K claim)",
+        "Build 25+ clinical-review blog posts with PubMed citations to match/beat their content volume",
+        "Commission small clinical study (n=50-100) — publish for authority"
+      ]
+    },
+    {
+      "name": "BGR-34",
+      "brand": "Aimil Pharmaceuticals",
+      "organic_visibility_score": 7.2,
+      "paid_presence": "high (B2B + B2C)",
+      "market_position": "clinically_focused_professional_segment",
+      "format": "tablet",
+      "price_per_month_inr": "150-250",
+      "top_ranking_keywords": [
+        {"kw":"BGR-34 diabetes","vol":8900},
+        {"kw":"Aimil diabetes supplement","vol":6700},
+        {"kw":"BGR-34 reviews","vol":5200},
+        {"kw":"best diabetes tablet India","vol":4100}
+      ],
+      "unique_positioning": "B2B doctor/clinic sales model + 'patent-pending formulation' claim",
+      "success_factors": ["strong doctor recommendation (clinical validation perception)","professional packaging","high margin (low discount dependency)"],
+      "weaknesses": ["limited online/content presence — relies on offline doctor networks","heavy clinical trial advertising (studies not publicly accessible)"],
+      "diabevita_differentiation": [
+        "Develop wholesale/clinic bulk pricing to compete in B2B channel",
+        "File patent for unique Gymnema + Chromium + Vitamin D2 + Inulin synergy combination",
+        "Build 'Doctor Recommended' programme targeting endocrinologists",
+        "Outcompete on online content and SEO (BGR-34 minimal content presence)"
+      ]
+    },
+    {
+      "name": "Organic India (Sugar Balance)",
+      "brand": "Organic India",
+      "organic_visibility_score": 6.9,
+      "paid_presence": "medium (mostly Meta ads)",
+      "market_position": "premium_sustainable",
+      "format": "capsule",
+      "price_per_month_inr": "200-300",
+      "top_ranking_keywords": [
+        {"kw":"organic india diabetes supplement","vol":4200},
+        {"kw":"herbal diabetes supplement organic","vol":3100},
+        {"kw":"sustainable diabetes powder","vol":1800}
+      ],
+      "unique_tactics": ["sustainability/fair-trade messaging","Meta/Instagram (200K+ followers)","yoga/wellness lifestyle integration","influencer partnerships (yoga teachers)"],
+      "weaknesses": ["limited paid search presence — relies on social organic","capsule format (not powder)","niche audience (yoga/organic crowd ≠ Ecowell's professional audience)"],
+      "diabevita_differentiation": [
+        "Ecowell audience: busy professionals (not yoga/spiritual crowd) — distinct positioning",
+        "Develop sustainability narrative around GMP facility + local ingredient sourcing",
+        "Allocate 15-20% budget to Meta targeting wellness audiences (exclude yoga/spiritual interests)",
+        "Product keyword capture only — do NOT adopt their brand sustainability angle"
+      ],
+      "crawl_note": "Product-only competitor for Diabevita. Do NOT benchmark Organic India brand positioning against Ecowell brand."
+    },
+    {
+      "name": "Ayurveda Megastore / Fragmented D2C Brands",
+      "brand": "multiple",
+      "organic_visibility_score": 4.5,
+      "paid_presence": "low",
+      "market_position": "fragmented_low_cost",
+      "price_per_month_inr": "30-70",
+      "characteristics": ["limited brand recognition","minimal content marketing","price-driven","high churn/low repeat purchase"],
+      "diabevita_differentiation": [
+        "Outcompete through content authority, clinical credibility, and mid-market positioning",
+        "Diabevita at ₹1499 for 250g (₹75-100/serving) justified by standardised extracts + formulation quality",
+        "Low-cost segment customers not primary target — focus on health-conscious professionals"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>{{ meta.subject }} — {{ meta.title }}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+
+<style>
+/* ═══════════════════════════════════════════════════════════
+   v3-seo-report — Ecowell SEO Audit Report Template
+   Design: Playfair Display · Plus Jakarta Sans · Lora
+   Palette: Forest green #0B3D2E · Sage #E7EFDE · Orange #F3722C
+   ═══════════════════════════════════════════════════════════ */
+
+/* ── Background colour preservation (critical for Playwright) ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* ── Design tokens ───────────────────────────────────────── */
+:root {
+  --forest-dark:  oklch(22% 0.085 155);
+  --forest-mid:   oklch(32% 0.080 155);
+  --sage-light:   oklch(94% 0.020 140);
+  --orange:       oklch(64% 0.175 44);
+  --orange-pale:  oklch(94% 0.040 50);
+  --paper:        oklch(98% 0.010 145);
+  --ink-900:      oklch(12% 0.020 145);
+  --ink-700:      oklch(28% 0.018 150);
+  --ink-500:      oklch(48% 0.015 152);
+  --ink-300:      oklch(68% 0.012 150);
+  --ink-100:      oklch(90% 0.012 148);
+
+  --page-gutter: 18mm;
+  --font-display: 'Playfair Display', 'Georgia', serif;
+  --font-ui:      'Plus Jakarta Sans', 'Helvetica Neue', sans-serif;
+  --font-body:    'Lora', 'Georgia', serif;
+}
+
+/* ── @page: full bleed — margins handled by table structure ── */
+@page {
+  size: A4;
+  margin: 0;
+}
+
+html { font-size: 10pt; background: var(--paper); }
+
+body {
+  font-family: var(--font-body);
+  color: var(--ink-700);
+  background: var(--paper);
+  line-height: 1.75;
+}
+
+/* ── Table-based header/footer: Chrome repeats thead/tfoot on every page ── */
+.doc-table  { display: table; width: 100%; border-collapse: collapse; }
+.doc-thead  { display: table-header-group; }
+.doc-tfoot  { display: table-footer-group; }
+.doc-tbody  { display: table-row-group; }
+.doc-thead tr, .doc-tfoot tr, .doc-tbody tr { display: table-row; }
+
+.doc-header-cell {
+  display: table-cell;
+  height: 11mm;
+  vertical-align: middle;
+  background: var(--sage-light);
+  border-bottom: 0.5px solid var(--ink-100);
+}
+
+.doc-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  padding: 0 var(--page-gutter);
+}
+
+.doc-header-left {
+  font-family: var(--font-ui);
+  font-size: 5pt;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--ink-500);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 65%;
+}
+
+.doc-header-right {
+  font-family: var(--font-body);
+  font-size: 6.5pt;
+  font-style: italic;
+  color: var(--ink-500);
+  white-space: nowrap;
+}
+
+.doc-content-cell {
+  display: table-cell;
+  padding: 5mm 0 6mm;
+  vertical-align: top;
+}
+
+.doc-footer-cell {
+  display: table-cell;
+  height: 9mm;
+  vertical-align: middle;
+  border-top: 0.5px solid var(--ink-100);
+  background: var(--paper);
+}
+
+.doc-footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  padding: 0 var(--page-gutter);
+}
+
+.doc-footer-left,
+.doc-footer-center,
+.doc-footer-right {
+  font-family: var(--font-ui);
+  font-size: 5pt;
+  letter-spacing: 0.20em;
+  text-transform: uppercase;
+  color: var(--ink-300);
+  font-weight: 400;
+}
+
+.doc-footer-center {
+  flex: 1;
+  text-align: center;
+  margin: 0 3mm;
+}
+
+.doc-footer-right::after {
+  content: {{ (footer.right if footer is defined and footer.right is defined else 'Page {n} of {total}') | footer_css }};
+}
+
+/* ── Watermark: fixed bottom-right, all pages including cover ── */
+.watermark {
+  position: fixed;
+  bottom: -2mm;
+  right: -2mm;
+  width: 58%;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.055;
+}
+.watermark img { width: 100%; display: block; }
+
+/* ── Cover page ─────────────────────────────────────────── */
+.cover {
+  background: var(--forest-dark);
+  width: 210mm;
+  min-height: 297mm;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  break-after: page;
+  page-break-after: always;
+}
+
+.cover-top-bar {
+  padding: 16mm var(--page-gutter) 0;
+  flex-shrink: 0;
+}
+
+.cover-top-rule {
+  height: 1.5px;
+  background: var(--orange);
+  margin-bottom: 5mm;
+  opacity: 0.90;
+}
+
+.cover-eyebrow {
+  font-family: var(--font-ui);
+  font-size: 5.5pt;
+  font-weight: 500;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 0;
+}
+
+.cover-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 var(--page-gutter);
+}
+
+.cover-name {
+  font-family: var(--font-display);
+  font-size: 52pt;
+  font-weight: 600;
+  font-style: italic;
+  color: oklch(96% 0.016 145);
+  line-height: 1.02;
+  margin-bottom: 5mm;
+  letter-spacing: -0.01em;
+  overflow-wrap: break-word;
+}
+
+.cover-title {
+  font-family: var(--font-ui);
+  font-size: 8pt;
+  font-weight: 500;
+  color: var(--orange);
+  letter-spacing: 0.32em;
+  margin-bottom: 10mm;
+  text-transform: uppercase;
+}
+
+.cover-divider {
+  height: 1px;
+  background: oklch(35% 0.060 155);
+  margin-bottom: 10mm;
+}
+
+.cover-meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0;
+  border: 0.5px solid oklch(35% 0.060 155);
+}
+
+.cover-meta-item {
+  padding: 4mm 5mm;
+  border-right: 0.5px solid oklch(35% 0.060 155);
+}
+
+.cover-meta-item:last-child {
+  border-right: none;
+}
+
+.cover-meta-label {
+  font-family: var(--font-ui);
+  font-size: 4.5pt;
+  font-weight: 500;
+  letter-spacing: 0.30em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 1.5mm;
+}
+
+.cover-meta-value {
+  font-family: var(--font-body);
+  font-size: 7.5pt;
+  color: oklch(88% 0.016 145);
+  line-height: 1.45;
+}
+
+.cover-bottom {
+  padding: 6mm var(--page-gutter);
+  border-top: 0.5px solid oklch(30% 0.055 155);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.cover-confidential {
+  font-family: var(--font-ui);
+  font-size: 4.5pt;
+  letter-spacing: 0.30em;
+  text-transform: uppercase;
+  color: oklch(45% 0.040 155);
+  font-weight: 500;
+}
+
+.cover-prepared-by {
+  font-family: var(--font-body);
+  font-size: 6pt;
+  font-style: italic;
+  color: oklch(55% 0.035 155);
+  font-weight: 400;
+  letter-spacing: 0.08em;
+}
+
+/* ── Content body ────────────────────────────────────────── */
+.doc-body {
+  padding: 0 var(--page-gutter);
+}
+
+/* ── Sections ────────────────────────────────────────────── */
+.doc-section {
+  margin-bottom: 8mm;
+  break-inside: avoid-page;
+  page-break-inside: avoid;
+}
+
+.doc-section.break-before {
+  break-before: page;
+  page-break-before: always;
+}
+
+/* ── Section header ──────────────────────────────────────── */
+.section-header {
+  position: relative;
+  margin: 5mm calc(-1 * var(--page-gutter)) 6mm;
+  padding: 4mm var(--page-gutter);
+  background: none;
+  border-top: 2px solid var(--orange);
+  border-bottom: 0.5px solid var(--ink-100);
+  display: flex;
+  align-items: baseline;
+  gap: 5mm;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.section-number {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 22pt;
+  color: var(--forest-dark);
+  letter-spacing: -0.02em;
+  flex-shrink: 0;
+  min-width: 14mm;
+  line-height: 1;
+}
+
+.section-title {
+  font-family: var(--font-ui);
+  font-size: 7.5pt;
+  font-weight: 500;
+  color: var(--ink-900);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  flex: 1;
+  line-height: 1.3;
+}
+
+.section-subtitle {
+  font-family: var(--font-body);
+  font-size: 7pt;
+  font-style: italic;
+  color: var(--ink-300);
+  flex-shrink: 0;
+}
+
+/* ── Markdown-rendered body ──────────────────────────────── */
+.section-body p {
+  font-family: var(--font-body);
+  font-size: 9pt;
+  line-height: 1.80;
+  margin-bottom: 3mm;
+  color: var(--ink-700);
+}
+
+.section-body p strong { font-weight: 500; color: var(--ink-900); }
+.section-body p em     { font-style: italic; color: var(--ink-500); }
+
+.section-body h2 {
+  font-family: var(--font-ui);
+  font-size: 7pt;
+  font-weight: 600;
+  color: var(--forest-dark);
+  letter-spacing: 0.20em;
+  text-transform: uppercase;
+  margin: 5mm 0 2.5mm;
+  padding-left: 3mm;
+  border-left: 2px solid var(--orange);
+  break-after: avoid;
+  page-break-after: avoid;
+  line-height: 1.4;
+}
+
+.section-body h3 {
+  font-family: var(--font-ui);
+  font-size: 6.5pt;
+  font-weight: 500;
+  color: var(--ink-500);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin: 4mm 0 2mm;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+
+.section-body ul,
+.section-body ol {
+  list-style: none;
+  padding: 0;
+  margin: 2mm 0 3.5mm;
+}
+
+.section-body ul li {
+  font-family: var(--font-body);
+  font-size: 8.5pt;
+  line-height: 1.65;
+  padding-left: 5mm;
+  position: relative;
+  margin-bottom: 2mm;
+  color: var(--ink-700);
+}
+
+.section-body ul li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--orange);
+  font-size: 7pt;
+  line-height: 1.7;
+}
+
+.section-body ol {
+  counter-reset: ol-counter;
+}
+
+.section-body ol li {
+  font-family: var(--font-body);
+  font-size: 8.5pt;
+  line-height: 1.65;
+  padding-left: 7mm;
+  position: relative;
+  margin-bottom: 2.5mm;
+  color: var(--ink-700);
+  counter-increment: ol-counter;
+}
+
+.section-body ol li::before {
+  content: counter(ol-counter);
+  position: absolute;
+  left: 0;
+  width: 4.5mm;
+  height: 4.5mm;
+  border-radius: 50%;
+  background: var(--forest-dark);
+  color: var(--paper);
+  font-family: var(--font-ui);
+  font-size: 5pt;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: 0.8mm;
+  text-align: center;
+  line-height: 4.5mm;
+}
+
+.section-body blockquote {
+  border-left: 2px solid var(--orange);
+  background: var(--orange-pale);
+  padding: 3mm 5mm;
+  margin: 4mm 0;
+  font-size: 8.5pt;
+  font-style: italic;
+  color: var(--ink-700);
+}
+
+.section-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 4mm 0;
+  font-size: 8pt;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.section-body thead tr {
+  background: var(--forest-dark);
+}
+
+.section-body th {
+  font-family: var(--font-ui);
+  font-size: 5.5pt;
+  font-weight: 500;
+  letter-spacing: 0.20em;
+  text-transform: uppercase;
+  color: oklch(92% 0.016 145);
+  padding: 2.5mm 3mm;
+  text-align: left;
+}
+
+.section-body td {
+  padding: 2mm 3mm;
+  border-bottom: 0.5px solid var(--ink-100);
+  font-family: var(--font-body);
+  color: var(--ink-700);
+  line-height: 1.5;
+  vertical-align: top;
+}
+
+.section-body tr:nth-child(even) td {
+  background: var(--sage-light);
+}
+
+.section-body hr {
+  border: none;
+  height: 0.5px;
+  background: var(--ink-100);
+  margin: 5mm 0;
+}
+</style>
+</head>
+<body>
+
+<!-- Watermark: fixed bottom-right, appears on all pages -->
+<div class="watermark" aria-hidden="true">
+  <img src="file://{{ _assets_base }}/logo.webp" alt="">
+</div>
+
+<!-- ── Cover page ─────────────────────────────────────── -->
+<div class="cover">
+
+  <div class="cover-top-bar">
+    <div class="cover-top-rule"></div>
+    <div class="cover-eyebrow">SEO Audit Report</div>
+  </div>
+
+  <div class="cover-main">
+    <div class="cover-name">{{ meta.subject }}</div>
+    <div class="cover-title">{{ meta.title }}{% if meta.subtitle is defined %} · {{ meta.subtitle }}{% endif %}</div>
+    <div class="cover-divider"></div>
+    <div class="cover-meta-grid">
+      <div class="cover-meta-item">
+        <div class="cover-meta-label">Date</div>
+        <div class="cover-meta-value">{{ meta.date }}</div>
+      </div>
+      <div class="cover-meta-item">
+        <div class="cover-meta-label">Scope</div>
+        <div class="cover-meta-value">{{ meta.scope if meta.scope is defined else '—' }}</div>
+      </div>
+      <div class="cover-meta-item">
+        <div class="cover-meta-label">Agents</div>
+        <div class="cover-meta-value">{{ meta.agents if meta.agents is defined else '—' }}</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cover-bottom">
+    <span class="cover-confidential">Confidential</span>
+    <span class="cover-prepared-by">Prepared by Saahil Basak</span>
+  </div>
+
+</div>
+<!-- end cover: break-after:page forces the table to page 2 -->
+
+<!-- Table starts on page 2. thead/tfoot repeat on every content page. -->
+<table class="doc-table">
+
+  <thead class="doc-thead">
+    <tr><td class="doc-header-cell">
+      <div class="doc-header-inner">
+        <span class="doc-header-left">{{ header.left if header is defined and header.left is defined else (meta.subject + ' · ' + meta.title) }}</span>
+        <span class="doc-header-right">{{ header.right if header is defined and header.right is defined else meta.date }}</span>
+      </div>
+    </td></tr>
+  </thead>
+
+  <tbody class="doc-tbody">
+    <tr><td class="doc-content-cell">
+      <div class="doc-body">
+
+        {% for section in sections %}
+        <div class="doc-section{% if section.get('break_before') %} break-before{% endif %}">
+
+          <div class="section-header">
+            {% if section.part is defined %}
+            <span class="section-number">{{ section.part }}</span>
+            {% endif %}
+            <span class="section-title">{{ section.title }}</span>
+            {% if section.subtitle is defined %}
+            <span class="section-subtitle">{{ section.subtitle }}</span>
+            {% endif %}
+          </div>
+
+          <div class="section-body">{{ section._html | safe }}</div>
+
+        </div>
+        {% endfor %}
+
+      </div>
+    </td></tr>
+  </tbody>
+
+  <tfoot class="doc-tfoot">
+    <tr><td class="doc-footer-cell">
+      <div class="doc-footer-inner">
+        <span class="doc-footer-left">{{ footer.left if footer is defined and footer.left is defined else 'Ecowell India · SEO Audit' }}</span>
+        <span class="doc-footer-center">{{ footer.center if footer is defined and footer.center is defined else '' }}</span>
+        <span class="doc-footer-right"></span>
+      </div>
+    </td></tr>
+  </tfoot>
+
+</table>
+
+</body>
+</html>

@@ -1,0 +1,167 @@
+======================================================================
+crawl4ai vs Screaming Frog — Parity Report
+Generated: 2026-03-14T14:13:29.886154Z
+Total URLs: 16 | Avg parity: 0.72
+======================================================================
+
+⚠ https://aceblend.com/ (parity=0.71)
+    ✓ title_text
+    ✓ title_length
+    ✓ meta_description_presence
+    ✓ meta_length
+    ✓ h1_count
+    ✓ h2_count_skipped_sf_cap
+    ✗ title_too_short (9 chars)
+    ✗ missing_h1
+
+⚠ https://cosmix.in/ (parity=0.78)
+    ✓ title_text
+    ✓ title_length
+    ✓ meta_description_presence
+    ✓ meta_length
+    ✓ h1_count
+    ✓ h1_text
+    ✓ h2_count_skipped_sf_cap
+    ✓ canonical
+    ✗ title_too_long (62 chars)
+    ✗ meta_too_long (175 chars)
+
+⚠ https://kapiva.in/ (parity=0.62)
+    ✓ title_text
+    ✓ title_length
+    ✓ meta_description_presence
+    ✓ meta_length
+    ✓ h1_count
+    ✓ h2_count_skipped_sf_cap
+    ✗ title_too_long (68 chars)
+    ✗ meta_too_long (191 chars)
+    ✗ missing_h1
+
+⚠ https://kapiva.in/blood-sugar-chronic-care/dia-free-capsules-helps-manage-sugar-levels/ (parity=0.5)
+    ✓ meta_description_presence
+    ✓ h2_count_skipped_sf_cap
+    ✗ js_render_divergence: SF missed JS-rendered content; crawl4ai correct
+
+❌ https://kapiva.in/kapiva-dia-free-juice-1-l/ (parity=0.0)
+    ✓ h2_count_skipped_sf_cap
+    ✗ js_render_divergence: SF missed JS-rendered content; crawl4ai correct
+    ✗ title_too_long (81 chars)
+    ✗ meta_too_long (207 chars)
+
+✅ https://organicindia.com/products/sugar-balance-capsules (parity=0.88)
+    ✓ title_text
+    ✓ title_length
+    ✓ meta_description_presence
+    ✓ meta_length
+    ✓ h1_count
+    ✓ h1_text
+    ✓ h2_count_skipped_sf_cap
+    ✓ canonical
+    ✗ meta_too_long (319 chars)
+
+❌ https://oziva.in/ (parity=0.25)
+    ✓ h1_count
+    ✓ h2_count_skipped_sf_cap
+    ✗ js_render_divergence: SF missed JS-rendered content; crawl4ai correct
+    ✗ title_too_long (70 chars)
+    ✗ missing_h1
+
+✅ https://wellbeingnutrition.com/ (parity=0.88)
+    ✓ title_text
+    ✓ title_length
+    ✓ meta_description_presence
+    ✓ meta_length
+    ✓ h1_count
+    ✓ h1_text
+    ✓ h2_count_skipped_sf_cap
+    ✓ canonical
+    ✗ title_too_long (64 chars)
+
+✅ https://wellbeingnutrition.com/products/diabetes-care-slow (parity=0.88)
+    ✓ title_text
+    ✓ title_length
+    ✓ meta_description_presence
+    ✓ meta_length
+    ✓ h1_count
+    ✓ h1_text
+    ✓ h2_count_skipped_sf_cap
+    ✓ canonical
+    ✗ meta_too_long (218 chars)
+
+⚠ https://www.ecowellonline.com/ (parity=0.78)
+    ✓ title_text
+    ✓ title_length
+    ✓ meta_description_presence
+    ✓ meta_length
+    ✓ h1_count
+    ✓ h1_text
+    ✓ h2_count_skipped_sf_cap
+    ✓ canonical
+    ✗ title_too_long (106 chars)
+    ✗ meta_too_long (224 chars)
+
+✅ https://www.ecowellonline.com/products/anti-diabetic-powder-diabevita-sugar-control (parity=0.88)
+    ✓ title_text
+    ✓ title_length
+    ✓ meta_description_presence
+    ✓ meta_length
+    ✓ h1_count
+    ✓ h1_text
+    ✓ h2_count_skipped_sf_cap
+    ✓ canonical
+    ✗ title_too_long (102 chars)
+
+✅ https://www.ecowellonline.com/products/ecowell-marine-collagen-powder (parity=0.88)
+    ✓ title_text
+    ✓ title_length
+    ✓ meta_description_presence
+    ✓ meta_length
+    ✓ h1_count
+    ✓ h1_text
+    ✓ h2_count_skipped_sf_cap
+    ✓ canonical
+    ✗ title_too_long (104 chars)
+
+✅ https://www.ecowellonline.com/products/ecowell-shilajit-resin (parity=0.88)
+    ✓ title_text
+    ✓ title_length
+    ✓ meta_description_presence
+    ✓ meta_length
+    ✓ h1_count
+    ✓ h1_text
+    ✓ h2_count_skipped_sf_cap
+    ✓ canonical
+    ✗ title_too_long (103 chars)
+
+✅ https://www.ecowellonline.com/products/himalayan-shilajit-honey-stick-energy-booster (parity=0.88)
+    ✓ title_text
+    ✓ title_length
+    ✓ meta_description_presence
+    ✓ meta_length
+    ✓ h1_count
+    ✓ h1_text
+    ✓ h2_count_skipped_sf_cap
+    ✓ canonical
+    ✗ title_too_long (104 chars)
+
+✅ https://www.ecowellonline.com/products/product-ecowell-plant-protein (parity=0.88)
+    ✓ title_text
+    ✓ title_length
+    ✓ meta_description_presence
+    ✓ meta_length
+    ✓ h1_count
+    ✓ h1_text
+    ✓ h2_count_skipped_sf_cap
+    ✓ canonical
+    ✗ title_too_long (115 chars)
+
+✅ https://www.ecowellonline.com/products/stamina-booster-formula-for-men (parity=0.88)
+    ✓ title_text
+    ✓ title_length
+    ✓ meta_description_presence
+    ✓ meta_length
+    ✓ h1_count
+    ✓ h1_text
+    ✓ h2_count_skipped_sf_cap
+    ✓ canonical
+    ✗ title_too_long (109 chars)

@@ -1,0 +1,100 @@
+{
+  "_meta": {
+    "product": "<Product Display Name>",
+    "product_slug": "<slug>",
+    "agents": ["SynthesisAgent", "OpportunityDetector"],
+    "purpose": "Keyword priority scores + budget allocation for synthesis and opportunity ranking",
+    "score_formula": "0.45×SV_norm + 0.20×Trend_norm + 0.15×(1-KD_norm) + 0.10×CommercialIntent + 0.10×ProductRelevance"
+  },
+
+  "score_weights": {
+    "sv_weight": 0.45,
+    "trend_weight": 0.20,
+    "kd_inverse_weight": 0.15,
+    "commercial_intent_weight": 0.10,
+    "product_relevance_weight": 0.10,
+    "normalization": {
+      "sv_max": 0,
+      "trend_cap": "<+XX%>",
+      "commercial_intent_scale": {
+        "commercial": 1.0,
+        "mixed": 0.5,
+        "informational": 0.0
+      },
+      "product_relevance_scale": {
+        "direct_product": 1.0,
+        "ingredient_related": 0.75,
+        "category_related": 0.5,
+        "peripheral": 0.25
+      }
+    }
+  },
+
+  "top_keywords": [
+    {
+      "rank": 1,
+      "keyword": "<highest priority keyword>",
+      "vol_india": 0,
+      "trend_norm": 0.0,
+      "kd": 0.0,
+      "intent": "commercial",
+      "product_relevance": "direct_product",
+      "priority_score": 0.0,
+      "recommended_action": "<Landing page hero / Primary ad group>",
+      "estimated_monthly_budget_inr": 0
+    },
+    {
+      "rank": 2,
+      "keyword": "<second priority keyword>",
+      "vol_india": 0,
+      "trend_norm": 0.0,
+      "kd": 0.0,
+      "intent": "commercial",
+      "product_relevance": "direct_product",
+      "priority_score": 0.0,
+      "recommended_action": "<Ad group / product page content>",
+      "estimated_monthly_budget_inr": 0
+    },
+    {
+      "rank": 3,
+      "keyword": "<third priority keyword>",
+      "vol_india": 0,
+      "trend_norm": 0.0,
+      "kd": 0.0,
+      "intent": "commercial",
+      "product_relevance": "ingredient_related",
+      "priority_score": 0.0,
+      "recommended_action": "<Ingredient page + ads>",
+      "estimated_monthly_budget_inr": 0
+    }
+  ],
+
+  "budget_allocation": {
+    "total_monthly_budget_inr": 0,
+    "allocation": [
+      {
+        "tier": "Tier 1 — Core Product Keywords",
+        "budget_pct": 40,
+        "keywords_count": 10,
+        "strategy": "Exact + phrase match; high CPA tolerance; direct to product page"
+      },
+      {
+        "tier": "Tier 2 — Ingredient & Benefit Keywords",
+        "budget_pct": 30,
+        "keywords_count": 15,
+        "strategy": "Phrase + modified broad; ingredient landing pages"
+      },
+      {
+        "tier": "Tier 3 — Awareness & Long-Tail",
+        "budget_pct": 20,
+        "keywords_count": 25,
+        "strategy": "Modified broad; blog/FAQ pages; maximize clicks strategy"
+      },
+      {
+        "tier": "Retargeting",
+        "budget_pct": 10,
+        "strategy": "Brand + navigational; remarketing lists; low CPC"
+      }
+    ]
+  }
+}

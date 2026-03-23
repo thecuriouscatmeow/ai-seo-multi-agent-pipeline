@@ -1,0 +1,17 @@
+{
+  "name": "seo-orchestrator",
+  "version": "1.0.0",
+  "description": "A Python-based SEO analysis pipeline for Ecowell.",
+  "main": "index.js",
+  "dependencies": {
+    "lighthouse": "^12.0.1"
+  },
+  "scripts": {
+    "lighthouse": "lighthouse",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

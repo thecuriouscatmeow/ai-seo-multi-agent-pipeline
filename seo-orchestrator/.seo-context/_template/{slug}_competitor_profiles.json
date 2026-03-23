@@ -1,0 +1,65 @@
+{
+  "_meta": {
+    "product": "<Product Display Name>",
+    "product_slug": "<slug>",
+    "agents": ["SERPAgent", "CompetitorDiscoveryAgent"],
+    "purpose": "Competitor keyword tactics, positioning weaknesses, and differentiation strategy",
+    "note": "These are SEO/keyword intelligence profiles. For crawl targets see config.yaml product_competitors."
+  },
+
+  "competitors": [
+    {
+      "name": "<Competitor Product Name>",
+      "brand": "<Competitor Brand Name>",
+      "organic_visibility_score": 0.0,
+      "paid_presence": "<high / medium / low>",
+      "market_position": "<e.g. budget_mass_market_leader / premium_clinical / niche>",
+      "format": "<tablet / capsule / powder / liquid>",
+      "price_per_month_inr": "<XX-XX>",
+      "top_ranking_keywords": [
+        {"kw": "<brand + category keyword>", "vol": 0},
+        {"kw": "<generic category keyword they rank for>", "vol": 0},
+        {"kw": "<ingredient keyword they rank for>", "vol": 0}
+      ],
+      "ad_headlines_observed": [
+        "<Observed ad headline 1>",
+        "<Observed ad headline 2>"
+      ],
+      "conversion_tactics": [
+        "<e.g. affordability messaging>",
+        "<e.g. celebrity endorsement>",
+        "<e.g. aggressive discounting>"
+      ],
+      "seo_strengths": [
+        "<e.g. 40+ blog posts>",
+        "<e.g. strong internal linking>",
+        "<e.g. brand-broad keyword dominance>"
+      ],
+      "weaknesses": [
+        "<e.g. raw herbs not standardised extracts>",
+        "<e.g. no absorption enhancement>",
+        "<e.g. no transparency on extract percentages>"
+      ],
+      "diabevita_differentiation": [
+        "<Specific angle to differentiate from this competitor>",
+        "<Content strategy to outrank them on their weak keywords>"
+      ]
+    },
+    {
+      "name": "<Second Competitor Product Name>",
+      "brand": "<Brand>",
+      "organic_visibility_score": 0.0,
+      "paid_presence": "<high / medium / low>",
+      "market_position": "<positioning>",
+      "format": "<format>",
+      "price_per_month_inr": "<XX-XX>",
+      "top_ranking_keywords": [
+        {"kw": "<keyword>", "vol": 0},
+        {"kw": "<keyword>", "vol": 0}
+      ],
+      "seo_strengths": ["<strength>"],
+      "weaknesses": ["<weakness>"],
+      "diabevita_differentiation": ["<differentiation angle>"]
+    }
+  ]
+}

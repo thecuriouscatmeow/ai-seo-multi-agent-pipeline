@@ -1,0 +1,190 @@
+# =============================================================
+# SEO Intelligence Orchestrator — Configuration
+# =============================================================
+# Edit this file to update target URLs, competitor URLs,
+# crawl settings, and output options.
+# =============================================================
+
+# ── Site Configuration ─────────────────────────────────────
+site:
+  name: "Ecowell"
+  base_url: "https://www.ecowellonline.com"
+
+  # Product registry — one entry per Ecowell product.
+  # slug: short identifier used to link product competitors below.
+  # url:  the canonical product page URL.
+  products:
+    - slug: "diabevita"
+      url: "https://www.ecowellonline.com/products/anti-diabetic-powder-diabevita-sugar-control"
+    - slug: "ecovita"
+      url: "https://www.ecowellonline.com/products/product-ecowell-plant-protein"
+    - slug: "skin power"
+      url: "https://www.ecowellonline.com/products/ecowell-marine-collagen-powder"
+    - slug: "stamina booster"
+      url: "https://www.ecowellonline.com/products/stamina-booster-formula-for-men"
+    - slug: "shilajit resin"
+      url: "https://www.ecowellonline.com/products/ecowell-shilajit-resin"
+    - slug: "powerstix"
+      url: "https://www.ecowellonline.com/products/himalayan-shilajit-honey-stick-energy-booster"
+    # ADD MORE PRODUCTS HERE, e.g.:
+    # - slug: "plant-protein"
+    #   url: "https://www.ecowellonline.com/products/<your-plant-protein-url>"
+
+  # Pages to crawl for own-site analysis.
+  target_urls:
+    - "https://www.ecowellonline.com/"
+    - "https://www.ecowellonline.com/products/anti-diabetic-powder-diabevita-sugar-control"
+    - "https://www.ecowellonline.com/products/product-ecowell-plant-protein"
+    - "https://www.ecowellonline.com/products/ecowell-marine-collagen-powder"
+    - "https://www.ecowellonline.com/products/stamina-booster-formula-for-men"
+    - "https://www.ecowellonline.com/products/ecowell-shilajit-resin"
+    - "https://www.ecowellonline.com/products/himalayan-shilajit-honey-stick-energy-booster"
+
+# ── Brand Competitors ──────────────────────────────────────
+# Brands whose overall SEO strategy, audience positioning, and content approach
+# we benchmark against at the brand level.
+# Only homepage / brand-level pages are crawled here.
+# Do NOT list product-only competitors (e.g. Organic India) here.
+brand_competitors:
+  - name: "Wellbeing Nutrition"
+    base_url: "https://wellbeingnutrition.com"
+    target_urls:
+      - "https://wellbeingnutrition.com/"
+
+  - name: "Aceblend"
+    base_url: "https://aceblend.com"
+    target_urls:
+      - "https://aceblend.com/"
+
+  - name: "Kapiva"
+    base_url: "https://kapiva.in"
+    target_urls:
+      - "https://kapiva.in/"
+
+  - name: "Cosmix"
+    base_url: "https://cosmix.in"
+    target_urls:
+      - "https://cosmix.in/"
+
+  - name: "Oziva"
+    base_url: "https://oziva.in"
+    target_urls:
+      - "https://oziva.in/"
+
+
+# ── Product Competitors ────────────────────────────────────
+# Per-product competitor pages. Only the exact pages listed are crawled.
+# product_slug must match a slug defined in site.products above.
+# Used by the SERP agent to run keyword gap analysis for that specific product only.
+# A brand like Organic India can appear here without appearing in brand_competitors —
+# we capture their product keywords without adopting their brand positioning.
+product_competitors:
+  - product_slug: "diabevita"
+    competitors:
+      - name: "Kapiva"
+        base_url: "https://kapiva.in"
+        target_urls:
+          - "https://kapiva.in/blood-sugar-chronic-care/dia-free-capsules-helps-manage-sugar-levels/"
+          - "https://kapiva.in/kapiva-dia-free-juice-1-l/"
+
+      - name: "Wellbeing Nutrition"
+        base_url: "https://wellbeingnutrition.com"
+        target_urls:
+          - "https://wellbeingnutrition.com/products/diabetes-care-slow"
+
+      - name: "Organic India"
+        base_url: "https://organicindia.com"
+        target_urls:
+          - "https://organicindia.com/products/sugar-balance-capsules"
+      # ADD product competitors for diabevita here, e.g.:
+      # - name: "Organic India"
+      #   base_url: "https://www.organicindia.com"
+      #   target_urls:
+      #     - "<their diabetes product page URL>"
+      # - name: "Himalaya Glucocare"
+      #   base_url: "https://himalayawellness.in"
+      #   target_urls:
+      #     - "<their glucocare product page URL>"
+
+  # ADD MORE PRODUCTS HERE, e.g.:
+  # - product_slug: "plant-protein"
+  #   competitors:
+  #     - name: "Aceblend"
+  #       base_url: "https://aceblend.com"
+  #       target_urls:
+  #         - "<aceblend plant protein page URL only>"
+
+# ── Crawler Settings ───────────────────────────────────────
+crawler:
+  timeout_seconds: 10             # Max time per page
+  max_concurrent_pages: 5         # Async concurrency limit
+  headless: true                  # Run browser headless
+  user_agent: "EcowellSEOBot/1.0"
+  respect_robots_txt: true
+
+  # ── Optional deep-audit flags (slower, off by default) ──
+  # Enable these for a full technical SEO audit run.
+  # check_image_sizes: issues HEAD requests per image to detect files > 100KB.
+  #   Adds ~2–5s per page depending on image count. Max 20 images checked per page.
+  # check_external_links: issues HEAD requests per external link to detect 4xx / no-response.
+  #   Adds ~3–8s per page depending on external link count. Max 15 links checked per page.
+  # Both can also be enabled at runtime via CLI flags:
+  #   python -m crawler.site_crawler --check-images
+  #   python -m crawler.site_crawler --check-external
+  check_image_sizes: false
+  check_external_links: false
+
+# ── Lighthouse Settings ────────────────────────────────────
+lighthouse:
+  enabled: true
+  strategy: "mobile"             # "mobile" or "desktop"
+  categories:
+    - "performance"
+    - "seo"
+  # Path to lighthouse CLI (override if not on PATH)
+  # cli_path: "/usr/local/bin/lighthouse"
+
+# ── Output Settings ────────────────────────────────────────
+output:
+  memory_dir: ".seo-memory"
+  context_dir: ".seo-context"
+  reports_dir: "reports"
+  # Overwrite existing JSON on each run
+  overwrite: true
+
+# ── LLM Settings (used in Phase 3+) ───────────────────────
+llm:
+  primary: "gemini"              # "gemini" or "claude"
+  # model names are read from .env
+
+# ── Strategy Intelligence Settings ───────────────────────
+strategy:
+  impact_weights:
+    search_demand: 0.4
+    commercial_intent: 0.3
+    gap_size: 0.2
+    competition: 0.1
+  intent_weights:
+    informational: 0.2
+    comparison: 0.6
+    commercial: 0.9
+    navigational: 0.1
+  effort_scale:
+    new_blog_post: 3
+    page_section_add: 1
+    page_rewrite: 2
+    schema_change: 1
+    landing_page: 4
+  sprint_duration_days: 30
+  max_sprints: 3
+
+query_intelligence:
+  query_budget: 50
+  max_concurrent_serper: 5
+  demand_proxy:
+    paa_plus_competitors: "medium"
+    related_only: "low"
+    dedicated_competitor_pages: "high"
+
+growth_stage:
+  domain_age_months: 8

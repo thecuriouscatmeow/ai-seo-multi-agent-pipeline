@@ -1,0 +1,103 @@
+{
+  "_meta": {
+    "product": "<Product Display Name>",
+    "product_slug": "<slug>",
+    "agents": ["PsychologyAgent", "EEATAgent", "ProgrammaticGenerator"],
+    "purpose": "AI-search optimised FAQ prompts (40-60 words) for ChatGPT/Gemini/Perplexity citation seeding and on-site FAQPage schema",
+    "seeding_locations": ["product_page", "faq_page", "ingredient_pages", "blog_posts"],
+    "target_word_count_per_answer": "40-60 words",
+    "compliance_rule": "Every answer involving medication interaction MUST include 'consult your doctor/healthcare provider'"
+  },
+
+  "cluster_1_pain_point": {
+    "label": "Pain-Point / Symptom-Driven",
+    "conversion_signal": "low-medium buy signal — build trust, establish relevance",
+    "prompts": [
+      {
+        "id": "P1",
+        "prompt": "<Question a real user would type into ChatGPT or Gemini — specific, personal, symptom-driven>",
+        "target_keywords": [
+          "<primary symptom keyword>",
+          "<condition management keyword>",
+          "<ingredient that helps keyword>",
+          "<natural approach keyword>"
+        ],
+        "answer": "<40-60 word answer: acknowledge the problem, explain mechanism briefly, mention key ingredients naturally, end with actionable step. Must use compliance-approved language.>",
+        "page_placement": ["product_page_faq", "faq_page", "<relevant blog slug>"]
+      },
+      {
+        "id": "P2",
+        "prompt": "<Second symptom-driven question — different angle from P1>",
+        "target_keywords": ["<keyword>", "<keyword>", "<ingredient keyword>"],
+        "answer": "<40-60 word answer with mechanism + ingredient + compliance framing>",
+        "page_placement": ["faq_page", "<blog slug>"]
+      }
+    ]
+  },
+
+  "cluster_2_safety_compatibility": {
+    "label": "Safety & Compatibility (High Concern — Highest Compliance Requirement)",
+    "conversion_signal": "medium — trust-building critical here",
+    "compliance_level": "MAXIMUM — physician consultation mandatory in every answer",
+    "prompts": [
+      {
+        "id": "P6",
+        "prompt": "<Are [product ingredients] safe if I'm taking [medication]? Can they interact?>",
+        "target_keywords": [
+          "<ingredient + drug interaction keyword>",
+          "<safe with medication keyword>",
+          "<combining herbs medicine>"
+        ],
+        "answer": "<40-60 word answer: acknowledge concern, state herbs are complementary not replacement, list key safety points, ALWAYS end with 'consult your doctor before combining with prescription medications.'>",
+        "page_placement": ["faq_page", "product_page_faq"]
+      }
+    ]
+  },
+
+  "cluster_3_product_specific": {
+    "label": "Product-Specific / Commercial Intent",
+    "conversion_signal": "high — near purchase decision",
+    "prompts": [
+      {
+        "id": "P11",
+        "prompt": "<What makes [Product Name] different from other [category] supplements?>",
+        "target_keywords": [
+          "<product name keyword>",
+          "<category comparison keyword>",
+          "<USP differentiator keyword>"
+        ],
+        "answer": "<40-60 word answer: state key differentiators (format, standardisation, certifications, USP), use compliance-safe language, end with proof point.>",
+        "page_placement": ["product_page_faq", "faq_page"]
+      },
+      {
+        "id": "P12",
+        "prompt": "<How do I take [Product]? What's the best time to take it?>",
+        "target_keywords": [
+          "<dosage timing keyword>",
+          "<how to take supplement keyword>",
+          "<best time to take keyword>"
+        ],
+        "answer": "<40-60 word answer: exact dosage, timing, method (with water/food/empty stomach), duration for results, compliance note.>",
+        "page_placement": ["product_page_faq", "faq_page"]
+      }
+    ]
+  },
+
+  "cluster_4_ingredient_education": {
+    "label": "Ingredient Education / Informational",
+    "conversion_signal": "low — top of funnel, build authority",
+    "prompts": [
+      {
+        "id": "P16",
+        "prompt": "<What does [key ingredient] do for [condition]?>",
+        "target_keywords": [
+          "<ingredient mechanism keyword>",
+          "<ingredient for condition keyword>",
+          "<ingredient science keyword>"
+        ],
+        "answer": "<40-60 word answer: name the active compound, state mechanism of action from research, reference traditional use, note it's in [Product].>",
+        "page_placement": ["<ingredient page slug>", "faq_page", "blog_posts"]
+      }
+    ]
+  }
+}

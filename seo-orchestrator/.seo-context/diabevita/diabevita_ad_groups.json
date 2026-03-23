@@ -1,0 +1,185 @@
+{
+  "_meta": {
+    "product": "Diabevita",
+    "product_slug": "diabevita",
+    "agents": ["ProgrammaticGenerator"],
+    "purpose": "Google Ads campaign structure, ad group keywords, bid strategy, and negative keyword master list",
+    "product_url": "https://www.ecowellonline.com/products/anti-diabetic-powder-diabevita-sugar-control",
+    "currency": "INR",
+    "total_monthly_budget_inr": {"min": 40000, "max": 60000}
+  },
+  "campaigns": [
+    {
+      "id": "C1",
+      "name": "PRODUCT BENEFIT FOCUS",
+      "budget_pct": 50,
+      "target_cpa_inr": {"min": 180, "max": 250},
+      "objective": "Direct product conversions — highest commercial intent keywords",
+      "ad_groups": [
+        {
+          "id": "C1.AG1",
+          "name": "Blood Sugar Control Powder",
+          "exact_match": ["blood sugar control powder"],
+          "phrase_match": ["sugar control powder","control powder blood sugar"],
+          "bid_strategy": {"target_cpa_inr": 220, "max_cpc_inr": 35},
+          "headlines": [
+            "Diabevita Sugar Control Powder | Herbal Support for Healthy Blood Sugar",
+            "Gymnema + Karela + Jamun Blend | Morning & Evening Dosing",
+            "US FDA-Registered | Standardised Ayurvedic Formula | Lemon Flavour"
+          ],
+          "descriptions": [
+            "Nutraceutical extract powder with 7+ Ayurvedic herbs. 250g. Better absorption with inulin base. No added sugar, soy-free, gluten-free.",
+            "1 scoop morning + evening, 30 mins before meals. Complements diet & exercise. Consult healthcare provider if pregnant or on meds."
+          ],
+          "landing_page": "https://www.ecowellonline.com/products/anti-diabetic-powder-diabevita-sugar-control",
+          "estimated_monthly_clicks": {"min": 890, "max": 1200},
+          "estimated_monthly_cost_inr": {"min": 24150, "max": 42000},
+          "expected_conversions": {"min": 45, "max": 60},
+          "expected_ctr_pct": "8-12"
+        },
+        {
+          "id": "C1.AG2",
+          "name": "Diabetes Supplement India",
+          "exact_match": ["diabetes supplement India"],
+          "phrase_match": ["diabetes supplement","supplement for diabetes","best diabetes supplement India"],
+          "negatives_extra": ["-type 1","-insulin","-injection","-medicine","-pharmaceutical"],
+          "bid_strategy": {"target_cpa_inr": 240, "max_cpc_inr": 30},
+          "landing_page": "https://www.ecowellonline.com/products/anti-diabetic-powder-diabevita-sugar-control",
+          "estimated_monthly_clicks": {"min": 620, "max": 780},
+          "expected_conversions": {"min": 35, "max": 48}
+        },
+        {
+          "id": "C1.AG3",
+          "name": "Natural Blood Sugar Support",
+          "phrase_match": ["natural blood sugar supplement","herbal blood sugar control","natural diabetes remedy"],
+          "negatives_extra": ["-cure","-treatment","-medicine","-pharmaceutical","-metformin"],
+          "bid_strategy": {"target_cpa_inr": 260, "max_cpc_inr": 28},
+          "landing_page": "https://www.ecowellonline.com/products/anti-diabetic-powder-diabevita-sugar-control",
+          "estimated_monthly_clicks": {"min": 480, "max": 620},
+          "expected_conversions": {"min": 28, "max": 36}
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "name": "INGREDIENT-SPECIFIC TARGETING",
+      "budget_pct": 25,
+      "target_cpa_inr": {"min": 220, "max": 300},
+      "objective": "Niche high-intent ingredient searchers — ingredient authority + brand recall",
+      "ad_groups": [
+        {
+          "id": "C2.AG1",
+          "name": "Gymnema Sylvestre",
+          "keywords": ["gymnema supplement","gymnema sylvestre supplement","gudmar powder"],
+          "bid_strategy": {"target_cpa_inr": 280, "max_cpc_inr": 25},
+          "ad_angle": "Rich in Gymnemic Acids | 25%+ Standardised Extract",
+          "landing_page_note": "Ingredient page /blogs/ingredients/gymnema-sylvestre",
+          "expected_monthly_conversions": {"min": 35, "max": 45}
+        },
+        {
+          "id": "C2.AG2",
+          "name": "Karela Jamun Combo",
+          "keywords": ["karela jamun powder","karela supplement","bitter gourd jamun"],
+          "bid_strategy": {"target_cpa_inr": 240, "max_cpc_inr": 22},
+          "ad_angle": "Traditional Ayurvedic Duo | Supports Insulin Function",
+          "expected_monthly_conversions": {"min": 28, "max": 38}
+        },
+        {
+          "id": "C2.AG3",
+          "name": "Chromium Picolinate",
+          "keywords": ["chromium picolinate supplement","chromium picolinate diabetes","chromium for blood sugar"],
+          "bid_strategy": {"target_cpa_inr": 300, "max_cpc_inr": 38},
+          "ad_angle": "Optimal Chromium Absorption | Supports Insulin Receptor Function",
+          "note": "Lower volume, higher CPC = premium positioning niche",
+          "expected_monthly_conversions": {"min": 18, "max": 25}
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "name": "EDUCATIONAL / AWARENESS",
+      "budget_pct": 20,
+      "target_cpa_inr": {"min": 300, "max": 400},
+      "objective": "Drive quality traffic to FAQ/blog; build brand authority; TOFU audience capture",
+      "ad_groups": [
+        {
+          "id": "C3.AG1",
+          "name": "How to Control Blood Sugar Naturally",
+          "broad_match": ["how to control blood sugar naturally"],
+          "phrase_match": ["natural ways to lower blood sugar","herbal blood sugar control methods"],
+          "negatives_extra": ["-medication","-medicine","-insulin","-pharmacy"],
+          "bid_strategy": {"strategy": "Maximize Clicks", "max_cpc_inr": 18},
+          "headlines": ["5 Natural Ways to Support Healthy Blood Sugar | Ayurvedic Guide"],
+          "landing_page_note": "Blog/FAQ page /blogs/how-to-lower-blood-sugar-naturally",
+          "expected_monthly_clicks": {"min": 1200, "max": 1800},
+          "expected_conversions": {"min": 48, "max": 72},
+          "conversion_rate_pct": "4-6 (to product interest)"
+        },
+        {
+          "id": "C3.AG2",
+          "name": "Diabetes Supplement Safety",
+          "keywords": ["herbal supplement diabetes safe","diabetes supplement medication interaction","safe blood sugar supplement"],
+          "bid_strategy": {"strategy": "Maximize Clicks", "max_cpc_inr": 16},
+          "landing_page_note": "FAQ/Trust page /pages/diabevita-faq",
+          "expected_monthly_clicks": {"min": 380, "max": 520},
+          "expected_conversions": {"min": 15, "max": 26}
+        }
+      ]
+    }
+  ],
+  "ad_group_keyword_sets": {
+    "label": "Copy-paste ready keyword sets for Google Ads",
+    "AG1_core_product_highest_intent": [
+      "+blood +sugar +control +powder",
+      "+sugar +control +supplement",
+      "+diabetes +supplement +india",
+      "\"blood sugar control powder\"",
+      "\"sugar control supplement\"",
+      "\"diabetes supplement\"",
+      "+blood +sugar +supplement",
+      "+herbal +diabetes +supplement"
+    ],
+    "AG2_ingredient_focus": [
+      "+gymnema +supplement",
+      "+karela +jamun +powder",
+      "+jamun +supplement",
+      "\"gymnema sylvestre supplement\"",
+      "\"karela jamun powder\"",
+      "+herbal +diabetes +medicine"
+    ],
+    "AG3_benefit_use_case": [
+      "+morning +blood +sugar +control",
+      "+pre-meal +sugar +control",
+      "+glucose +control +powder",
+      "+natural +blood +sugar +supplement",
+      "\"blood sugar management\""
+    ],
+    "AG4_educational_long_tail": [
+      "+how +to +control +blood +sugar +naturally",
+      "+herbal +remedy +blood +sugar",
+      "+best +diabetes +powder",
+      "+natural +diabetes +remedy",
+      "\"diabetes supplement safe\""
+    ],
+    "AG5_comparative_competitive": [
+      "+best +herbal +diabetes +supplement",
+      "+herbal +vs +medicine +diabetes",
+      "+diabetes +supplement +reviews",
+      "+compare +diabetes +supplements",
+      "\"is herbal supplement effective\""
+    ]
+  },
+  "negative_keywords_master_list": {
+    "trademark_brand_conflicts": ["glucophage","metformin","insulin","acarbose","januvia","glipizide","amaryl"],
+    "medical_procedure_terms": ["surgery","transplant","dialysis","amputation","insulin pump","continuous glucose monitor","CGM"],
+    "dangerous_claims": ["cure","treat","prevent","reverse","medication replacement","stop taking medicine","replacement for insulin"],
+    "unrelated_niches": ["type 1 diabetes","gestational diabetes","diabetic neuropathy","diabetic retinopathy"],
+    "format_mismatches": ["juice","drink","liquid","tablet","capsule","injection","tea"],
+    "competitor_brands": ["Horlicks Diabetes Plus","1mg Tata","Nestle Resource Diabetic","BGR-34","Patanjali Divya","Baidyanath"],
+    "price_sensitive_monitor": {
+      "keywords": ["free","cheap","discount","coupon"],
+      "recommendation": "Suppress unless running seasonal discount campaign — high click volume but low conversion vs premium positioning"
+    },
+    "diy_content": ["recipe","homemade","DIY","how to make"]
+  }
+}

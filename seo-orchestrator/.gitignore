@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environment
+.env
+venv/
+.venv/
+env/
+
+# Output data (large files, not tracked)
+.seo-memory/*.json
+reports/**/*.md
+
+# Keep directory stubs
+!.seo-memory/.gitkeep
+!reports/product_reports/.gitkeep
+!reports/competitor_reports/.gitkeep
+!reports/opportunity_reports/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

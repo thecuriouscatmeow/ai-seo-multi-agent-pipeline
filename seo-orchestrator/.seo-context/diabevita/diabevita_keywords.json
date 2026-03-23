@@ -1,0 +1,96 @@
+{
+  "_meta": {
+    "product": "Diabevita",
+    "product_slug": "diabevita",
+    "product_url": "https://www.ecowellonline.com/products/anti-diabetic-powder-diabevita-sugar-control",
+    "agents": ["SERPAgent", "OpportunityDetector", "FunnelAgent"],
+    "source_date": "2025-12-13",
+    "market": "India"
+  },
+  "tier1": [
+    {"rank":1,"keyword":"blood sugar control powder","vol_india":12500,"vol_global":18500,"trend_12m":"+18%","cpc_inr":27,"kd":0.75,"intent":"commercial","match":"phrase","action":"LANDING PAGE HERO — Google Ads primary"},
+    {"rank":2,"keyword":"sugar control supplement","vol_india":9800,"vol_global":14200,"trend_12m":"+22%","cpc_inr":23,"kd":0.72,"intent":"commercial","match":"phrase","action":"Core product keyword — secondary ad group"},
+    {"rank":3,"keyword":"diabetes supplement India","vol_india":8900,"vol_global":12800,"trend_12m":"+19%","cpc_inr":25,"kd":0.70,"intent":"commercial","match":"phrase","action":"Geo-targeted ads"},
+    {"rank":4,"keyword":"gymnema supplement","vol_india":8200,"vol_global":11500,"trend_12m":"+21%","cpc_inr":21,"kd":0.65,"intent":"commercial","match":"exact","action":"Ingredient page + ads"},
+    {"rank":5,"keyword":"karela jamun powder","vol_india":7400,"vol_global":10200,"trend_12m":"+17%","cpc_inr":19,"kd":0.62,"intent":"commercial","match":"exact","action":"Formula-specific campaign"},
+    {"rank":6,"keyword":"herbal diabetes medicine","vol_india":6800,"vol_global":9500,"trend_12m":"+15%","cpc_inr":24,"kd":0.68,"intent":"commercial","match":"phrase","action":"Content + ads — FAQ page target"},
+    {"rank":7,"keyword":"glucose control powder","vol_india":6200,"vol_global":8900,"trend_12m":"+20%","cpc_inr":26,"kd":0.76,"intent":"commercial","match":"phrase","action":"Landing page + ads"},
+    {"rank":8,"keyword":"natural blood sugar supplement","vol_india":5900,"vol_global":8200,"trend_12m":"+18%","cpc_inr":23,"kd":0.71,"intent":"commercial","match":"phrase","action":"Ads + blog content"},
+    {"rank":9,"keyword":"best diabetes powder","vol_india":5400,"vol_global":7600,"trend_12m":"+22%","cpc_inr":29,"kd":0.78,"intent":"commercial","match":"broad","action":"Comparison page + ads"},
+    {"rank":10,"keyword":"sugar management supplement","vol_india":5100,"vol_global":7100,"trend_12m":"+19%","cpc_inr":22,"kd":0.67,"intent":"commercial","match":"phrase","action":"Content + retargeting ads"}
+  ],
+  "tier2": [
+    {"rank":11,"keyword":"jamun supplement","vol_india":4800,"trend_12m":"+16%","cpc_inr":20,"kd":0.58,"intent":"commercial"},
+    {"rank":12,"keyword":"karela supplement","vol_india":4600,"trend_12m":"+14%","cpc_inr":18,"kd":0.52,"intent":"commercial"},
+    {"rank":13,"keyword":"gymnema sylvestre supplement","vol_india":4300,"trend_12m":"+12%","cpc_inr":20,"kd":0.60,"intent":"commercial"},
+    {"rank":14,"keyword":"diabetic supplement powder","vol_india":4100,"trend_12m":"+18%","cpc_inr":25,"kd":0.69,"intent":"commercial"},
+    {"rank":15,"keyword":"chromium picolinate supplement","vol_india":3900,"trend_12m":"+25%","cpc_inr":31,"kd":0.82,"intent":"commercial"},
+    {"rank":16,"keyword":"herbal blood sugar control","vol_india":3800,"trend_12m":"+20%","cpc_inr":28,"kd":0.74,"intent":"commercial"},
+    {"rank":17,"keyword":"ayurvedic diabetes supplement","vol_india":3600,"trend_12m":"+17%","cpc_inr":26,"kd":0.71,"intent":"commercial"},
+    {"rank":18,"keyword":"diabetes management powder","vol_india":3500,"trend_12m":"+15%","cpc_inr":23,"kd":0.63,"intent":"commercial"},
+    {"rank":19,"keyword":"morning blood sugar control","vol_india":3300,"trend_12m":"+23%","cpc_inr":30,"kd":0.79,"intent":"commercial","use_case":"fasting glucose / dawn phenomenon"},
+    {"rank":20,"keyword":"pre-meal sugar control","vol_india":3200,"trend_12m":"+21%","cpc_inr":28,"kd":0.75,"intent":"commercial","use_case":"30min before meals dosage angle"},
+    {"rank":21,"keyword":"glucose metabolism support","vol_india":3100,"trend_12m":"+19%","cpc_inr":22,"kd":0.61,"intent":"mixed"},
+    {"rank":22,"keyword":"insulin sensitivity supplement","vol_india":3000,"trend_12m":"+18%","cpc_inr":20,"kd":0.59,"intent":"mixed"},
+    {"rank":23,"keyword":"herbal extract powder","vol_india":2900,"trend_12m":"+20%","cpc_inr":18,"kd":0.68,"intent":"mixed"},
+    {"rank":24,"keyword":"guduchi supplement","vol_india":2800,"trend_12m":"+16%","cpc_inr":16,"kd":0.54,"intent":"mixed"},
+    {"rank":25,"keyword":"nutraceutical powder diabetes","vol_india":2700,"trend_12m":"+24%","cpc_inr":21,"kd":0.85,"intent":"mixed"}
+  ],
+  "tier3_summary": {
+    "rank_range": "41-75",
+    "vol_range_india": "500-1800",
+    "cpc_range_inr": "12-22",
+    "kd_range": "0.35-0.60",
+    "intent_mix": "50% informational",
+    "content_type": "Long-form blog / FAQ / educational",
+    "examples": [
+      "guduchi supplement","inulin prebiotic powder","fasting blood sugar natural control",
+      "herbal diabetes cure","non-GMO diabetes powder","vitamin D diabetes supplement",
+      "gut health blood sugar","HbA1c reduction naturally"
+    ]
+  },
+  "long_tail_clusters": {
+    "pain_point_informational": {
+      "aggregate_vol_india": 18500,
+      "examples": [
+        {"kw":"how to control blood sugar naturally without medicine","vol":2100},
+        {"kw":"best natural remedy for high blood sugar","vol":1900},
+        {"kw":"herbal supplement for managing blood sugar","vol":1800},
+        {"kw":"can herbal supplements help with diabetes","vol":1650},
+        {"kw":"natural supplement for insulin sensitivity","vol":950},
+        {"kw":"does jamun reduce blood sugar","vol":720},
+        {"kw":"how much gymnema for blood sugar management","vol":650},
+        {"kw":"herbal remedy for high morning blood sugar","vol":790},
+        {"kw":"fasting blood sugar natural control methods","vol":620},
+        {"kw":"post-meal blood sugar spike prevention herbs","vol":590}
+      ]
+    },
+    "product_commercial": {
+      "examples": [
+        {"kw":"diabetes supplement powder before meals","vol":1450},
+        {"kw":"sugar control powder reviews","vol":530},
+        {"kw":"best herbal diabetes powder India","vol":500},
+        {"kw":"cheap diabetes supplement online","vol":480},
+        {"kw":"diabetes supplement safe with medication","vol":850},
+        {"kw":"supplement for prediabetes prevention","vol":330}
+      ]
+    },
+    "co_benefit": {
+      "examples": [
+        {"kw":"blood sugar control energy boost","vol":310},
+        {"kw":"metabolism booster diabetes supplement","vol":290},
+        {"kw":"weight management blood sugar control","vol":200},
+        {"kw":"cholesterol management diabetes supplement","vol":190},
+        {"kw":"stress management diabetes supplement","vol":160}
+      ]
+    }
+  },
+  "intent_channel_map": [
+    {"intent":"commercial_highest","example_kw":"blood sugar control powder","channel":"PAID_PRIORITY","budget_pct":40,"content_type":"product_landing_page","roas_est":"3.2-4.5x","roi_days":"15-30"},
+    {"intent":"commercial_high","example_kw":"diabetes supplement India","channel":"PAID_PRIMARY","budget_pct":25,"content_type":"product_review_page","roas_est":"2.8-3.8x","roi_days":"20-35"},
+    {"intent":"commercial_medium","example_kw":"best diabetes powder","channel":"PAID_SEO_MIX","budget_pct":15,"content_type":"comparison_page","roas_est":"2.2-3.2x","roi_days":"25-45"},
+    {"intent":"informational_commercial_mix","example_kw":"how to control blood sugar naturally","channel":"ORGANIC_PRIORITY","budget_pct":10,"content_type":"faq_blog","roas_est":"1.5-2.2x","roi_days":"45-90"},
+    {"intent":"informational","example_kw":"do herbal supplements help diabetes","channel":"ORGANIC_ONLY","budget_pct":5,"content_type":"educational_blog","roi_days":"60-120"},
+    {"intent":"navigational","example_kw":"Diabevita reviews","channel":"PAID_RETARGETING","budget_pct":5,"content_type":"brand_review_page","roas_est":"4.5-6.0x","roi_days":"5-15"}
+  ]
+}
